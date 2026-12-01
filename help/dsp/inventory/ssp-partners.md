@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 9d4ed06ec7196fc10be86a3e8c5c94701c90d170
+source-git-commit: 614514eee66295625b946002378ac8e4a7c284f0
 workflow-type: tm+mt
-source-wordcount: '471'
+source-wordcount: '473'
 ht-degree: 3%
 ---
 # Parceiros SSP
@@ -44,7 +44,7 @@ Uma plataforma do lado da oferta (SSP) é uma plataforma de tecnologia de public
 | [!DNL FreeWheel] | [!DNL Comcast] | [!DNL TubeMogul] ou Adobe Advertising | Suporte PG | Global | USD, EUR, AUD, GBP | Área de trabalho de vídeo, dispositivos móveis e CTV |
 | [!DNL Google Authorized Buyers] (anteriormente [!DNL Google AdX]) | [!DNL Google] | Adobe NA - 44912714<br>Adobe APAC e EU - 89185975 | Suporte PG | Global | USD, BRL | Área de trabalho de áudio e dispositivos móveis<br><br>Área de trabalho de exibição e dispositivos móveis<br><br>Área de trabalho de vídeo, dispositivos móveis e CTV |
 | [!DNL GumGum] |  | Adobe Advertising | — | Global | USD | Exibir desktop e dispositivo móvel<br><br>Área de trabalho e dispositivo móvel de vídeo |
-| [!DNL Index] | [!DNL Index] | [!DNL Adobe Display]<br>[!DNL Adobe Video] | — | Global | USD | Exibir desktop e dispositivo móvel<br><br>Área de trabalho de vídeo, dispositivo móvel e CTV |
+| [!DNL Index] | [!DNL Index] | Adobe Advertising | — | Global | USD | Exibir desktop e dispositivo móvel<br><br>Área de trabalho de vídeo, dispositivo móvel e CTV |
 | [!DNL Magnite DV+] | [!DNL Magnite] (anteriormente [!DNL Rubicon]) | [!DNL TubeMogul] ou Adobe Advertising | Suporte PG | Global | USD | Área de trabalho de áudio e dispositivos móveis<br><br>Área de trabalho de exibição e dispositivos móveis<br><br>Área de trabalho de vídeo, dispositivos móveis e CTV |
 | [!DNL Magnite SpringServe (formerly Magnite Streaming)] | [!DNL Magnite] (anteriormente [!DNL Telaria] e [!DNL Tremor]) | [!DNL TubeMogul] ou Adobe Advertising | Suporte PG | Global | AUD, USD | Área de trabalho de vídeo, dispositivos móveis e CTV |
 | [!DNL Microsoft Monetize] | [!DNL Microsoft] (anteriormente [!DNL Xandr], [!DNL AppNexus]) | ID do assento de vídeo: 9094<br>ID do assento de vídeo: 3939 | — | Global | USD | Exibir desktop e dispositivo móvel<br><br>Área de trabalho de vídeo, dispositivo móvel e CTV |

@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '2452'
+source-wordcount: '2449'
 ht-degree: 2%
 ---
 # Advertising Search, Social &amp; Commerce {#search-social-commerce}
@@ -64,7 +64,7 @@ ht-degree: 2%
     + [Excluir uma métrica personalizada](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-delete.md)
     + [Configurações de métrica personalizada](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-settings.md)
   + Tarefas comuns de navegação, edição e seleção {#navigation-editing-selection}
-    + [Selecionar várias linhas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)
+    + [Várias linhas do Select](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)
     + [Especificar uma data usando o calendário](/help/search-social-commerce/common-tasks/navigation-editing-selection/calendar.md)
     + [Mostrar e ocultar um gráfico de tendências](/help/search-social-commerce/common-tasks/navigation-editing-selection/trend-chard-show-hide.md)
     + [Atualizar dados nas exibições de gerenciamento](/help/search-social-commerce/common-tasks/navigation-editing-selection/refresh.md)
@@ -256,6 +256,8 @@ ht-degree: 2%
     + [Recursos disponíveis para gerenciar métricas de conversão](/help/search-social-commerce/goals/conversions/conversions-about.md)
     + [Gerar e implementar uma tag de rastreamento de conversão do Adobe Advertising](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
     + [Gerenciar as métricas de conversão de um anunciante](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)
+    + [Criar um pixel [!DNL ChatGPT Ads] &#x200B;](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
+    + [Criar um evento de conversão  [!DNL ChatGPT Ads] &#x200B;](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
     + Conversões aprimoradas {#enhanced-conversions}
       + [Criar uma ação de conversão para uma  [!DNL Google Ads] conversão aprimorada para clientes potenciais](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
       + [Fazer upload de dados de conversão offline para conversões aprimoradas](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)
@@ -264,8 +266,8 @@ ht-degree: 2%
 + Direcionamento {#targeting}
   + Públicos-alvo {#audiences-new-ui}
     + [Gerenciar públicos](/help/search-social-commerce/targeting/audiences/audience-manage.md)
-    + [Gerenciar metas de público-alvo para campanhas e grupos de anúncios](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
-    + [Gerenciar exclusões de público alvo para campanhas e grupos de anúncios](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
+    + [Gerenciar destinos de público-alvo para [!DNL Google Ads] e [!DNL Microsoft Advertising]](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
+    + [Gerenciar exclusões de público-alvo para [!DNL Google Ads] e [!DNL Microsoft Advertising]](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
   + [Gerenciar [!DNL Google Ads] destinos de pesquisa dinâmica](/help/search-social-commerce/targeting/dynamic-search-target-manage.md)
   + [Gerenciar disposições](/help/search-social-commerce/targeting/placement-manage.md)
 + Biblioteca {#library}

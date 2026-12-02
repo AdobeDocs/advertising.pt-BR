@@ -13,14 +13,18 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '114'
+source-wordcount: '149'
 ht-degree: 0%
 ---
 # (Nova interface do usuário) Recursos disponíveis para gerenciar métricas de conversão
 
-Na exibição [!UICONTROL Goals] > [!UICONTROL Conversions], você pode fazer o seguinte:
+A exibição [!UICONTROL Goals] > [!UICONTROL Conversions] tem guias separadas para [!UICONTROL Other Networks] e [!UICONTROL ChatGPT Ads].
+
+## Guia [!UICONTROL Other Networks]
+
+Nessa guia, é possível fazer o seguinte:
 
 * [Gerar uma tag de rastreamento de conversão do Adobe Advertising](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
 
@@ -37,3 +41,11 @@ Na exibição [!UICONTROL Goals] > [!UICONTROL Conversions], você pode fazer o 
 * [Crie ações de conversão para [!DNL Google Ads] conversões aprimoradas para clientes potenciais](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md) a serem rastreadas para contas [!DNL Google Ads] individuais.
 
 * [Carregar dados de conversão offline próprios](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md) para mapear para suas [!DNL Google Ads] conversões avançadas existentes para clientes potenciais e [[!DNL Microsoft Advertising] conversões avançadas](https://help.ads.microsoft.com/#apex/ads/en/60178).
+
+## Guia [!UICONTROL ChatGPT Ads]
+
+Nessa guia, é possível fazer o seguinte para uma conta do [!DNL ChatGPT Ads] selecionada:
+
+* [Criar um pixel e copiar seu código](conversion-pixel-chatgpt-create.md).
+
+* [Crie eventos de conversão](conversion-event-chatgpt-create.md) para associar a campanhas.

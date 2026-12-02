@@ -1,5 +1,5 @@
 ---
-title: Gerenciar exclusões de público alvo para campanhas e grupos de anúncios
+title: Gerenciar exclusões de público para [!DNL Google Ads] e [!DNL Microsoft Advertising]
 description: Saiba mais sobre as exclusões de público do Google Ads e do Microsoft Advertising, incluindo como excluir exclusões de Google Ads.
 feature: Search Campaign Management
 product_v2:
@@ -16,14 +16,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '269'
+source-wordcount: '288'
 ht-degree: 0%
 ---
-# Gerenciar exclusões de público alvo para campanhas e grupos de anúncios
+# Gerenciar exclusões de público para [!DNL Google Ads] e [!DNL Microsoft Advertising]
 
 *[!DNL Google Ads]e [!DNL Microsoft Advertising] contas apenas*
+
+>[!NOTE]
+>
+>Os procedimentos desta página não se aplicam a [!DNL ChatGPT Ads]. Para excluir públicos-alvo personalizados de uma campanha [!DNL ChatGPT Ads], selecione-os na configuração &quot;[!UICONTROL Exclude audience]&quot; nas [configurações da campanha](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), em vez de na exibição [!UICONTROL Exclusions].
 
 Uma exclusão de público-alvo impede que os anúncios em uma campanha ou grupo de anúncios sejam exibidos aos usuários em um [público-alvo](audience-manage.md) específico.
 
@@ -93,9 +97,9 @@ Você pode excluir uma ou mais [!DNL Google Ads] exclusões de público-alvo. N�
 
 1. (Opcional) Filtre a lista para incluir exclusões específicas de público-alvo.
 
-1. Marque a caixa de seleção ao lado de cada exclusão de [!DNL Google Ads] a ser excluída. Não inclua exclusões de outra rede de anúncios na seleção.
+1. Select a caixa de seleção ao lado de cada exclusão de [!DNL Google Ads] a ser excluída. Não inclua exclusões de outra rede de anúncios na seleção.
 
-   Para obter dicas sobre como selecionar várias linhas, consulte &quot;[Selecionar várias linhas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Para obter dicas sobre como selecionar várias linhas, consulte &quot;[Várias linhas do Select](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Na barra de ferramentas de ações em massa, clique em **[!UICONTROL Delete]**.
 
@@ -105,11 +109,11 @@ Você pode excluir uma ou mais [!DNL Google Ads] exclusões de público-alvo. N�
 
 Copie as informações visíveis nas linhas selecionadas, de acordo com os filtros e colunas aplicados visíveis na exibição. As informações são salvas como valores separados por tabulação (TSV).
 
-1. Marque a caixa de seleção ao lado de cada linha cujos dados você deseja copiar.
+1. Select a caixa de seleção ao lado de cada linha cujos dados você deseja copiar.
 
 1. Na barra de ferramentas de ações em massa, clique em **[!UICONTROL Copy]**.
 
 >[!MORELIKETHIS]
 >
 >* [Gerenciar públicos-alvo](audience-manage.md)
->* [Gerenciar metas de público-alvo para campanhas e grupos de anúncios](audience-targets-manage.md)
+>* [Gerenciar destinos de público-alvo para [!DNL Google Ads] e [!DNL Microsoft Advertising]](audience-targets-manage.md)

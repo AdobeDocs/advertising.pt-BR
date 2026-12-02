@@ -1,5 +1,5 @@
 ---
-title: Gerenciar metas de público-alvo para campanhas e grupos de anúncios
+title: Gerenciar metas de público-alvo para [!DNL Google Ads] e [!DNL Microsoft Advertising]
 description: Saiba como gerenciar metas de público-alvo e seus ajustes de oferta para o Google Ads e o Microsoft Advertising.
 feature: Search Campaign Management
 product_v2:
@@ -16,14 +16,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '562'
+source-wordcount: '580'
 ht-degree: 0%
 ---
-# Gerenciar metas de público-alvo para campanhas e grupos de anúncios
+# Gerenciar metas de público-alvo para [!DNL Google Ads] e [!DNL Microsoft Advertising]
 
 *[!DNL Google Ads]e [!DNL Microsoft Advertising] contas apenas*
+
+>[!NOTE]
+>
+>Os procedimentos desta página não se aplicam a [!DNL ChatGPT Ads]. Para direcionar públicos-alvo personalizados em uma campanha [!DNL ChatGPT Ads], selecione-os na configuração &quot;[!UICONTROL Include audience]&quot; nas [configurações da campanha](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), em vez de na exibição [!UICONTROL Targets].
 
 [!DNL Google Ads] campanhas e grupos de anúncios, e [!DNL Microsoft Advertising] grupos de anúncios, podem direcionar [públicos-alvo](audience-manage.md) específicos da mesma rede de anúncios. A rede de anúncios determina o tamanho que um público-alvo deve ter para ser direcionado.
 
@@ -99,9 +103,9 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 1. No menu principal, clique em **[!UICONTROL Targeting]>[!UICONTROL Audiences]** e depois clique na guia **[!UICONTROL Targets]**.
 
-1. Marque a caixa de seleção ao lado de cada target a ser editado.
+1. Marque a caixa de seleção ao lado de cada público alvo a ser editado.
 
-   Para obter dicas sobre como selecionar várias linhas, consulte &quot;[Selecionar várias linhas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Para obter dicas sobre como selecionar várias linhas, consulte &quot;[Várias linhas do Select](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Na barra de ferramentas de ações em massa, clique em **[!UICONTROL Edit]**.
 
@@ -123,7 +127,7 @@ Você pode pausar um público-alvo ativo para desativar a licitação para esse 
 
 1. (Opcional) Filtre a lista para incluir públicos-alvo específicos.
 
-1. Marque a caixa de seleção ao lado de cada alvo cujo status você deseja alterar.
+1. Marque a caixa de seleção ao lado de cada target cujo status você deseja alterar.
 
 1. Na barra de ferramentas de ações em massa, clique em uma das seguintes opções:
 
@@ -139,7 +143,7 @@ Você pode pausar um público-alvo ativo para desativar a licitação para esse 
 
 Copie as informações visíveis nas linhas selecionadas, de acordo com os filtros e colunas aplicados visíveis na exibição. As informações são salvas como valores separados por tabulação (TSV).
 
-1. Marque a caixa de seleção ao lado de cada linha cujos dados você deseja copiar.
+1. Select a caixa de seleção ao lado de cada linha cujos dados você deseja copiar.
 
 1. Na barra de ferramentas de ações em massa, clique em **[!UICONTROL Copy]**.
 
@@ -157,9 +161,9 @@ Para [!UICONTROL Increase] e [!UICONTROL Decrease], insira um valor não negativ
 
 Para um valor definido, 0% não ajusta a oferta. Outros valores compatíveis variam de -90% a 900%. Por exemplo, se a oferta no nível da palavra-chave for 1 USD e o ajuste de oferta do público-alvo for de 50%, a oferta desse público-alvo aumentará para 1,50 USD.
 
-**[!UICONTROL Status]:** Selecione **[!UICONTROL Active]** para habilitar lances ou **[!UICONTROL Paused]** para desabilitar lances para o destino.
+**[!UICONTROL Status]:** Select **[!UICONTROL Active]** para habilitar lances ou **[!UICONTROL Paused]** para desabilitar lances para o destino.
 
 >[!MORELIKETHIS]
 >
 >* [Gerenciar públicos-alvo](audience-manage.md)
->* [Gerenciar exclusões de público alvo para campanhas e grupos de anúncios](audience-exclusions.md)
+>* [Gerenciar exclusões de público-alvo para [!DNL Google Ads] e [!DNL Microsoft Advertising]](audience-exclusions.md)

@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Optimization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
 workflow-type: tm+mt
-source-wordcount: '854'
+source-wordcount: '894'
 ht-degree: 0%
 ---
 # Opções de rastreamento de conversão para o Search, Social e Commerce
@@ -34,6 +34,8 @@ Search, Social e Commerce podem usar dados de conversão que são rastreados das
 * **Conversões de Adobe Analytics:** o anunciante usa o rastreamento de Adobe Analytics para todas as conversões. Essa opção requer uma integração Adobe Advertising-Adobe Analytics. Consulte &quot;[rastreamento de conversão do Adobe Analytics](conversion-tracking-analytics.md)&quot; para obter mais informações.
 
 * **[!DNL Google Analytics]conversões:** O anunciante usa a marca [!DNL Google Analytics] para rastrear todas as conversões. Consulte &quot;[[!DNL Google Ads] dados de conversão em Pesquisa, Social e Commerce](google-conversion-data.md)&quot; para obter mais informações sobre as conversões sincronizadas automaticamente.
+
+* **[!DNL ChatGPT Ads]conversões:** O anunciante [cria e implementa um [!DNL ChatGPT Ads] pixel](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md) e [cria eventos de conversão](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md) para a conta de anúncio. [!DNL ChatGPT Ads] conversões rastreadas, conversões click-through e conversões view-through estão disponíveis na [[!UICONTROL Campaigns] visualização](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-view-about). Esta configuração é separada do [rastreamento baseado em sufixo de página de aterrissagem e [!DNL Analytics] relatórios](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#account-details).
 
 * **Conversões rastreadas pelo anunciante:** (somente clientes Search, Social e Commerce) O anunciante fornece ao Search, Social e Commerce um arquivo de feed com qualquer combinação de dados de conversão online e offline. Consulte &quot;[Rastreamento de conversão usando um feed de ID EF](feed-efid.md)&quot; e &quot;[Rastreamento de conversão usando um feed de ID de transação](feed-transaction-id.md).&quot;
 

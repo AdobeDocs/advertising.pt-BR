@@ -10,9 +10,9 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '1023'
+source-wordcount: '1026'
 ht-degree: 0%
 ---
 # (Nova interface do usuário) Gerar e implementar uma tag de rastreamento de conversão do Adobe Advertising
@@ -28,6 +28,8 @@ Crie uma tag de conversão separada para cada conjunto de métricas que você de
 >Este recurso não adiciona marcas de imagem nem [!DNL JavaScript] marcas às páginas da Web do anunciante. Forneça as tags ao anunciante ou à agência uma lista de páginas da Web nas quais inserir cada uma. As tags devem ser adicionadas de acordo com o procedimento normal do anunciante para atualização de páginas da Web.
 
 1. No menu principal, clique em **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
+
+1. Clique na guia **[!UICONTROL Other Networks]**.
 
 1. Na barra de ferramentas principal, clique em **[!UICONTROL Conversion Tag]**.
 
@@ -99,7 +101,7 @@ As seguintes tarefas são necessárias para configurar tags de rastreamento de c
 
    1. Na seção Configuração do evento:
 
-      1. Selecione os seguintes valores:
+      1. Select os seguintes valores:
 
          **Extensão:** `Core`
 

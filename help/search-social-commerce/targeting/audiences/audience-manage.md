@@ -1,6 +1,6 @@
 ---
 title: Gerenciar públicos
-description: Saiba mais sobre a biblioteca de público-alvo e como gerenciar públicos-alvo compatíveis com o Google Ads e o Microsoft Advertising.
+description: Saiba mais sobre a biblioteca de público-alvo e como gerenciar públicos-alvo com suporte do [!DNL Google Ads], [!DNL Microsoft Advertising] e [!DNL ChatGPT Ads].
 feature: Search Campaign Management
 product_v2:
   - id: a829a185-511f-4bf8-8dcf-9e684f8011cf
@@ -19,26 +19,44 @@ role_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '630'
+source-wordcount: '928'
 ht-degree: 0%
 ---
 # Gerenciar públicos
 
-*[!DNL Google Ads]e [!DNL Microsoft Advertising] contas apenas*
+Somente contas *[!DNL Google Ads], [!DNL Microsoft Advertising] e [!DNL ChatGPT Ads]*
 
 Um público é um grupo de usuários que podem ser usados como um [alvo](audience-targets-manage.md) ou uma [exclusão](audience-exclusions.md) para campanhas e grupos de anúncios com suporte na mesma rede de anúncios. A rede de anúncios determina o tamanho que um público-alvo deve ter para ser direcionado.
 
+Para [!DNL ChatGPT Ads], selecione os públicos a serem incluídos ou excluídos nas [configurações de campanha](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), em vez das exibições [!UICONTROL Targets] e [!UICONTROL Exclusions].
+
 ## Sobre a exibição [!UICONTROL Library] {#audience-view-about}
 
-A exibição [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library] lista os públicos do anunciante selecionado. Para exibir [!DNL Google Ads] e [!DNL Microsoft Advertising] públicos, selecione **[!UICONTROL All Other Network]** no menu **[!UICONTROL Network]**.
+A exibição [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library] lista os públicos do anunciante selecionado.
 
-A biblioteca inclui [!DNL Google Ads] públicos-alvo com base em dados do cliente, no mercado e semelhantes, e [!DNL Microsoft Advertising] públicos-alvo de remarketing, remarketing dinâmico, personalizado, correspondência do cliente, no mercado e semelhantes.
+### Públicos-alvo por rede
 
-A visualização dos dados requer a permissão [!UICONTROL View Audiences]. Selecionar linhas e excluir públicos com suporte requer a permissão [!UICONTROL Edit Audience Library].
+Use o menu **[!UICONTROL Network]** para escolher os públicos-alvo a serem exibidos:
+
+* **[!UICONTROL All Other Network]:** [!DNL Google Ads] e [!DNL Microsoft Advertising] públicos-alvo, incluindo:
+
+  * **[!DNL Google Ads]:** públicos-alvo do cliente baseados em dados, no mercado e semelhantes.
+
+  * **[!DNL Microsoft Advertising]:** Remarketing, remarketing dinâmico, personalizado, correspondência de cliente, no mercado e públicos semelhantes.
+
+* **[!UICONTROL ChatGPT Ads]:** públicos-alvo da lista de clientes que pertencem a contas individuais do [!DNL ChatGPT Ads].
+
+### Permissões necessárias
+
+* **[!UICONTROL View Audiences]:** Exibir dados de público.
+
+* **[!UICONTROL Edit Audience Library]:** Crie públicos, selecione linhas e exclua os públicos com suporte.
 
 ### Ações disponíveis
+
+* [Criar um público-alvo personalizado  [!DNL ChatGPT Ads]  a partir de uma lista de clientes](#audience-chatgpt-create)
 
 <!--
 Restricted to internal beta users:
@@ -74,7 +92,7 @@ Você pode usar públicos-alvo com base nas seguintes fontes de dados:
 
 * **Listas de email do Adobe Campaign:** sua equipe de conta da Adobe pode ajudá-lo a configurar um fluxo de trabalho para criar e atualizar uma audiência de correspondência com o cliente [!DNL Google Ads] de uma lista de email no [!DNL Campaign]. O fluxo de trabalho está configurado em [!DNL Campaign], não na biblioteca de público-alvo. Consulte &quot;[Criar um público-alvo de correspondência do cliente a partir de uma lista de emails do Adobe Campaign](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-campaign-email-list.md).&quot;
 
-* **Listas de dados do cliente:** anunciantes com contas [!DNL Google Ads] ou [!DNL Microsoft Advertising] qualificadas podem usar audiences de correspondência de clientes com base em arquivos CSV que contêm identificadores primários de seus sistemas de CRM (relacionamento com o cliente).
+* **Listas de dados do cliente:** anunciantes com contas [!DNL Google Ads] ou [!DNL Microsoft Advertising] qualificadas podem usar audiences de correspondência de clientes com base em arquivos CSV que contêm identificadores primários de seus sistemas de CRM (relacionamento com o cliente). [!DNL ChatGPT Ads] contas oferecem suporte a [públicos-alvo personalizados criados a partir de listas de clientes CSV ou TXT](#audience-chatgpt-create).
 
 * **Listas de remarketing dinâmicas:** anunciantes com contas do [!DNL Microsoft Advertising] podem usar públicos com base em usuários que interagiram recentemente com seus produtos, como visualizadores de produtos ou compradores anteriores. Esses públicos-alvo exigem a tag de rastreamento de conversão e público-alvo do JavaScript da rede de anúncios nas páginas da Web relevantes.
 
@@ -86,7 +104,53 @@ Você pode usar públicos-alvo com base nas seguintes fontes de dados:
 
 >[!NOTE]
 >
->O Search, Social e Commerce não armazena dados de clientes que você carrega ou dados de clientes de [!DNL Adobe] segmentos usados para criar ou editar um público-alvo.
+>Para [!DNL Google Ads] e [!DNL Microsoft Advertising] públicos-alvo, o Search, Social e Commerce não armazena dados do cliente que você carrega ou dados do cliente de [!DNL Adobe] segmentos usados para criar ou editar um público-alvo.
+
+## Criar um público-alvo personalizado de [!DNL ChatGPT Ads] a partir de uma lista de clientes {#audience-chatgpt-create}
+
+*Anúncios em [!DNL ChatGPT] são um recurso piloto de[!DNL OpenAI]*
+
+Crie um público-alvo personalizado a partir de uma lista de clientes para direcionar ou excluir pessoas em suas campanhas do [!DNL ChatGPT Ads]. A criação de uma audiência requer a permissão [!UICONTROL Edit Audience Library].
+
+Você não pode editar um público-alvo de [!DNL ChatGPT Ads] depois de criá-lo. Para usar uma lista de clientes diferente, crie um novo público e atualize as [configurações da campanha](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md).
+
+### Preparar o arquivo de público
+
+Use um arquivo CSV ou TXT de até 500 MB. Os identificadores compatíveis incluem endereços de email e números de telefone brutos ou com hash SHA-256, além de IDs de publicidade brutas da Android (GAIDs).
+
+* **CSV:** Inclua cabeçalhos que identifiquem os dados em cada coluna. Os cabeçalhos com suporte são `email`, `phone_number`, `phone`, `email_sha256`, `phone_number_sha256` e `gaid`.
+
+* **TXT:** Incluir um identificador por linha, sem uma linha de cabeçalho. Você selecionará o tipo de identificador ao fazer upload do arquivo.
+
+### Fazer upload da lista e criar o público
+
+1. No menu principal, clique em **[!UICONTROL Targeting]>[!UICONTROL Audiences]** e depois clique na guia **[!UICONTROL Library]**.
+
+1. Select **[!UICONTROL ChatGPT Ads]** no menu **[!UICONTROL Network]**.
+
+1. Clique em **[!UICONTROL Create Audience]**.
+
+1. Em **[!UICONTROL Basic Settings]**, selecione [!DNL ChatGPT Ads] e a conta.
+
+1. Em **[!UICONTROL Audience Details]**, insira um **[!UICONTROL Audience Name]** e um **[!UICONTROL Description]** opcional.
+
+1. Leia as políticas de privacidade [!DNL Adobe] e [!DNL ChatGPT] vinculadas e marque a caixa de seleção para indicar que você concorda com os termos delas.
+
+1. Para **[!UICONTROL Audience file]**, selecione o arquivo do seu dispositivo ou rede.
+
+1. (Somente arquivos TXT) Select o **[!UICONTROL Identifier type]**: *[!UICONTROL Email]*, *[!UICONTROL Phone]*, *[!UICONTROL Android advertising ID (GAID)]*, *[!UICONTROL Hashed Email (SHA-256)]* ou *[!UICONTROL Hashed Phone (SHA-256)]*.
+
+1. Clique em **[!UICONTROL Upload File]** e aguarde a conclusão do upload.
+
+1. Clique em **[!UICONTROL Review and Save]**.
+
+1. Revise as configurações. Para alterar uma configuração, clique em **[!UICONTROL Edit]** na seção aplicável.
+
+1. Clique em **[!UICONTROL Create]**.
+
+O processamento pode levar algum tempo. Na exibição [!UICONTROL Library], clique em **[!UICONTROL Refresh]** para atualizar os dados de público-alvo.
+
+Após o processamento, selecione o público em **[!UICONTROL Include audience]** ou **[!UICONTROL Exclude audience]** nas [configurações da campanha](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md). O público-alvo deve pertencer à mesma conta da campanha e atender aos requisitos de qualificação para inclusão ou exclusão.
 
 <!--
 Restricted to internal beta users: audience creation and library editing.
@@ -270,9 +334,9 @@ Você pode excluir [!DNL Microsoft Advertising] públicos de remarketing dinâmi
 
 1. No menu principal, clique em **[!UICONTROL Targeting]>[!UICONTROL Audiences]** e depois clique na guia **[!UICONTROL Library]**.
 
-1. Selecione **[!UICONTROL All Other Network]** no menu **[!UICONTROL Network]**.
+1. Select **[!UICONTROL All Other Network]** no menu **[!UICONTROL Network]**.
 
-1. Marque a caixa de seleção ao lado de um público-alvo de remarketing dinâmico.
+1. Marque a caixa de seleção ao lado de um público de remarketing dinâmico.
 
 1. Na barra de ferramentas de ações em massa, clique em **[!UICONTROL Delete]**.
 
@@ -282,11 +346,11 @@ Você pode excluir [!DNL Microsoft Advertising] públicos de remarketing dinâmi
 
 Copie as informações visíveis nas linhas selecionadas, de acordo com os filtros e colunas aplicados visíveis na exibição. As informações são salvas como valores separados por tabulação (TSV).
 
-1. Marque a caixa de seleção ao lado de cada linha cujos dados você deseja copiar.
+1. Select a caixa de seleção ao lado de cada linha cujos dados você deseja copiar.
 
 1. Na barra de ferramentas de ações em massa, clique em **[!UICONTROL Copy]**.
 
 >[!MORELIKETHIS]
 >
->* [Gerenciar metas de público-alvo para campanhas e grupos de anúncios](audience-targets-manage.md)
->* [Gerenciar exclusões de público alvo para campanhas e grupos de anúncios](audience-exclusions.md)
+>* [Gerenciar destinos de público-alvo para [!DNL Google Ads] e [!DNL Microsoft Advertising]](audience-targets-manage.md)
+>* [Gerenciar exclusões de público-alvo para [!DNL Google Ads] e [!DNL Microsoft Advertising]](audience-exclusions.md)

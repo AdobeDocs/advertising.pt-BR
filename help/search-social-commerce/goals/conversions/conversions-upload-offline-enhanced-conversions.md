@@ -13,9 +13,9 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
 workflow-type: tm+mt
-source-wordcount: '905'
+source-wordcount: '908'
 ht-degree: 0%
 ---
 # Fazer upload de dados de conversão offline para conversões aprimoradas
@@ -30,15 +30,17 @@ Você pode carregar dados de conversão offline primários, incluindo endereços
 
 1. No menu principal, clique em **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
 
+1. Clique na guia **[!UICONTROL Other Networks]**.
+
 1. Acima da tabela de dados, clique em **[!UICONTROL Set up Conversion]**.
 
 1. Especifique as configurações de upload de dados:
 
    1. Na guia [!UICONTROL Basic Details]:
 
-      1. Selecione o [!UICONTROL Setup Method] *[!UICONTROL Data Upload]*.
+      1. Select o [!UICONTROL Setup Method] *[!UICONTROL Data Upload]*.
 
-      1. Selecione o [!UICONTROL Platform]: *[!UICONTROL Google]* ou *[!UICONTROL Microsoft]*.
+      1. Select o [!UICONTROL Platform]: *[!UICONTROL Google]* ou *[!UICONTROL Microsoft]*.
 
       1. Clique em **[!UICONTROL Next]**.
 
@@ -48,7 +50,7 @@ Você pode carregar dados de conversão offline primários, incluindo endereços
 
          É possível editar o arquivo para incluir seus dados, salvar as alterações e, em seguida, fazer upload do arquivo para a conta de rede de publicidade especificada.
 
-      1. Selecione a conta de rede de publicidade para a qual os dados serão carregados.
+      1. Select é a conta da rede de publicidade na qual os dados serão carregados.
 
       1. Na caixa [!UICONTROL Upload Conversion File], siga um destes procedimentos:
 
@@ -64,7 +66,7 @@ Você pode carregar dados de conversão offline primários, incluindo endereços
 
 1. No menu principal, clique em **[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Admin] >[!UICONTROL Conversions]** e depois clique na guia **[!UICONTROL Upload]**.
 
-1. Selecione a rede de publicidade e depois a conta.
+1. Select, a rede de publicidade e depois a conta.
 
 1. (Opcional) Para baixar um modelo com todos os [campos de dados obrigatórios](#enhanced-conversions-leads-data) no formato [!DNL Microsoft Excel], clique em **[!UICONTROL View Template]** e baixe o arquivo de acordo com o procedimento normal do navegador.
 

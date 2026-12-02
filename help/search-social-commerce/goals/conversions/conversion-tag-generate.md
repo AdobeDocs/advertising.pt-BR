@@ -10,9 +10,9 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '1023'
+source-wordcount: '1026'
 ht-degree: 0%
 ---
 # (Nova interface do usuário) Gerar e implementar uma tag de rastreamento de conversão do Adobe Advertising
@@ -28,6 +28,8 @@ Crie uma tag de conversão separada para cada conjunto de métricas que você de
 >Este recurso não adiciona marcas de imagem nem [!DNL JavaScript] marcas às páginas da Web do anunciante. Forneça as tags ao anunciante ou à agência uma lista de páginas da Web nas quais inserir cada uma. As tags devem ser adicionadas de acordo com o procedimento normal do anunciante para atualização de páginas da Web.
 
 1. No menu principal, clique em **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
+
+1. Clique na guia **[!UICONTROL Other Networks]**.
 
 1. Na barra de ferramentas principal, clique em **[!UICONTROL Conversion Tag]**.
 
@@ -77,13 +79,13 @@ Quando várias métricas são rastreadas, elas são unidas por um E comercial (`
 
 Você pode configurar o rastreamento de conversão para o Search, Social e Commerce usando tags na Adobe Experience Platform. As tags estão disponíveis para clientes do Adobe CX Enterprise como um recurso incluso de valor agregado.
 
-As seguintes tarefas são necessárias para configurar tags de rastreamento de conversão para o Search, Social e Commerce na interface do usuário da Experience Platform ou na interface da Coleção de dados da Experience Platform. Para obter informações completas e instruções para configurar tags, consulte o Guia de Tags da Experience Platform, começando com &quot;[Visão geral das tags](https://experienceleague.adobe.com/pt-br/docs/experience-platform/tags/home)&quot; e &quot;[Guia de início rápido](https://experienceleague.adobe.com/pt-br/docs/experience-platform/tags/get-started/quick-start).&quot;
+As seguintes tarefas são necessárias para configurar tags de rastreamento de conversão para o Search, Social e Commerce na interface do usuário da Experience Platform ou na interface da Coleção de dados da Experience Platform. Para obter informações completas e instruções para configurar tags, consulte o Guia de Tags da Experience Platform, começando com &quot;[Visão geral das tags](https://experienceleague.adobe.com/en/docs/experience-platform/tags/home)&quot; e &quot;[Guia de início rápido](https://experienceleague.adobe.com/en/docs/experience-platform/tags/get-started/quick-start).&quot;
 
 >[!PREREQUISITES]
 >
 >Para instalar a extensão de tag necessária, peça ao administrador da organização acesso aos recursos de Coleção de Dados na interface do usuário, incluindo a permissão `manage_properties`.
 
-1. Na [Interface da Coleção de Dados](https://experience.adobe.com/#/data-collection/), instale a [Extensão](https://experienceleague.adobe.com/pt-br/docs/experience-platform/tags/ui/extensions/overview) do Adobe Advertising:
+1. Na [Interface da Coleção de Dados](https://experience.adobe.com/#/data-collection/), instale a [Extensão](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/extensions/overview) do Adobe Advertising:
 
    1. Na propriedade aplicável, abra o catálogo de extensões e selecione **Adobe Advertising**.
 
@@ -99,7 +101,7 @@ As seguintes tarefas são necessárias para configurar tags de rastreamento de c
 
    1. Na seção Configuração do evento:
 
-      1. Selecione os seguintes valores:
+      1. Select os seguintes valores:
 
          **Extensão:** `Core`
 
@@ -131,7 +133,7 @@ As seguintes tarefas são necessárias para configurar tags de rastreamento de c
 
          **Nome da Propriedade de Conversão:** O nome da propriedade de conversão (por exemplo, `form_completes`).
 
-         **Valor:** O valor numérico da propriedade de conversão (por exemplo, `1` para rastrear formulários_completes) ou escolha um [elemento de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/tags/ui/data-elements) existente.
+         **Valor:** O valor numérico da propriedade de conversão (por exemplo, `1` para rastrear formulários_completes) ou escolha um [elemento de dados](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/data-elements) existente.
 
       1. Clique em **Manter alterações**.
 

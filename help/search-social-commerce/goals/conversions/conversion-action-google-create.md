@@ -13,9 +13,9 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '512'
+source-wordcount: '515'
 ht-degree: 0%
 ---
 # (Nova interface) Criar uma ação de conversão para uma conversão aprimorada de [!DNL Google Ads] para clientes potenciais
@@ -34,13 +34,15 @@ Suporte indisponível para contas do [!DNL Microsoft Advertising].
 
 1. No menu principal, clique em **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
 
+1. Clique na guia **[!UICONTROL Other Networks]**.
+
 1. Acima da tabela de dados, clique em **[!UICONTROL Set up Conversion]**.
 
 1. Especifique as [configurações da ação de conversão](#conversion-action-settings-google).
 
-   1. Selecione o [!UICONTROL Setup Method] *[!UICONTROL Create Conversion]*.
+   1. Select o [!UICONTROL Setup Method] *[!UICONTROL Create Conversion]*.
 
-   1. Selecione a conta e o tipo de conversão: *[!UICONTROL Import conversion]*.
+   1. Select a conta e selecione o tipo de conversão: *[!UICONTROL Import conversion]*.
 
    1. Clique em **[!UICONTROL Next]**.
 
@@ -70,7 +72,7 @@ Suporte indisponível para contas do [!DNL Microsoft Advertising].
 
 **[!UICONTROL Select Account]:** A conta [!DNL Google Ads] aplicável.
 
-**[!UICONTROL Type of conversions]:** O tipo de conversão a ser rastreada: Selecione *[!UICONTROL Import conversion]*. Todos os outros tipos são usados para criar tags de rastreamento de conversão (não ações de conversão) para outros tipos de conversões.
+**[!UICONTROL Type of conversions]:** O tipo de conversão a ser rastreada: Select *[!UICONTROL Import conversion]*. Todos os outros tipos são usados para criar tags de rastreamento de conversão (não ações de conversão) para outros tipos de conversões.
 
 ### Seção Configurações de conversão
 
@@ -90,9 +92,9 @@ Suporte indisponível para contas do [!DNL Microsoft Advertising].
 
 **[!UICONTROL Count]:** [Quantas conversões contar por clique ou interação](https://support.google.com/google-ads/answer/3438531): *[!UICONTROL Every (Recommended for every purchases because every purchase is valuable)]* ou *[!UICONTROL One (Recommended for leads, sign-ups and other conversions for which only the first interaction is valuable)]*.
 
-**[!UICONTROL Click-Through Conversion Window]:** O número máximo de dias após uma interação de anúncio para a qual as conversões são registradas. Para campanhas de pesquisa, exibição e compras, a janela pode ser de 1 a 90 dias. Selecione um número ou selecione **[!UICONTROL Custom]** e insira um número.
+**[!UICONTROL Click-Through Conversion Window]:** O número máximo de dias após uma interação de anúncio para a qual as conversões são registradas. Para campanhas de pesquisa, exibição e compras, a janela pode ser de 1 a 90 dias. Select um número ou selecione **[!UICONTROL Custom]** e insira um número.
 
-**[!UICONTROL View-Through Conversion Window]:** o número máximo de dias depois que um usuário exibe seus anúncios nos quais as conversões de view-through são registradas. Para campanhas de pesquisa, exibição e compras, a janela pode ser de 1 a 90 dias. Selecione um número ou selecione **[!UICONTROL Custom]** e insira um número.
+**[!UICONTROL View-Through Conversion Window]:** o número máximo de dias depois que um usuário exibe seus anúncios nos quais as conversões de view-through são registradas. Para campanhas de pesquisa, exibição e compras, a janela pode ser de 1 a 90 dias. Select um número ou selecione **[!UICONTROL Custom]** e insira um número.
 
 **[!UICONTROL Attribution Model]:** [O modelo de atribuição que determina quanto crédito cada interação de anúncio recebe](https://support.google.com/google-ads/answer/6259715?sjid=8211249329930775138): *[!UICONTROL Data driven]* ou *[!UICONTROL Last click]*.
 

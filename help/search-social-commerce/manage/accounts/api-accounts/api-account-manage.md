@@ -9,9 +9,9 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '3256'
+source-wordcount: '3364'
 ht-degree: 0%
 ---
 # (Nova interface do usuário) Gerenciar contas de rede de anúncios por meio da conexão de API
@@ -122,7 +122,7 @@ Para habilitar ou desabilitar a atividade em uma conta, alterar os parâmetros d
 
 1. No menu principal, clique em **[!UICONTROL Manage]** \> **[!UICONTROL Accounts]**.
 
-1. Selecione a conta de uma das seguintes maneiras:
+1. Select a conta de uma das seguintes maneiras:
 
    * Marque a caixa de seleção ao lado do nome da conta e clique em **[!UICONTROL Edit]** na barra de ferramentas de ações em massa.
 
@@ -178,7 +178,7 @@ Quando você habilita uma conta de rede de publicidade, o Search, Social e Comme
 
    * (Nas configurações da conta):
 
-     1. Selecione a conta de uma das seguintes maneiras:
+     1. Select a conta de uma das seguintes maneiras:
 
         * Mantenha o cursor sobre o nome da conta, clique em **...** e em **[!UICONTROL Edit]**.
 
@@ -262,7 +262,9 @@ As configurações da conta variam de acordo com a rede de anúncios. Talvez voc
 
 (Visível enquanto você cria uma conta que usa autenticação pop-up) Conecte-se à rede de anúncios usando as credenciais do anunciante. A guia exibe o status da conexão e inclui **[!UICONTROL Open login again]** para reabrir o pop-up de logon.
 
-### Guia [!UICONTROL Select Accounts]/[!UICONTROL Account Details]
+### Guia [!UICONTROL Select Accounts]/[!UICONTROL Account Details] {#account-details}
+
+Para contas do [!DNL ChatGPT Ads], a guia é chamada de **[!UICONTROL Enter Account Details]**.
 
 **[!UICONTROL Account Name]:** O nome a ser exibido para a conta no Search, Social e Commerce.
 
@@ -271,6 +273,16 @@ As configurações da conta variam de acordo com a rede de anúncios. Talvez voc
 >Se você tiver uma integração Search, Social e Commerce-Adobe Analytics e alterar o nome da conta de pesquisa, peça à sua Equipe de conta da Adobe para atualizar o mapeamento.
 
 **[!UICONTROL Linked Ad Accounts]:** (Visível enquanto você cria uma conta que usa autenticação pop-up) A conta da rede de anúncios a ser sincronizada. Escolha entre as contas publicitárias vinculadas ao logon na rede.
+
+**[!UICONTROL Access Key]:** ([!DNL ChatGPT Ads] contas somente; obrigatório) a chave de acesso usada para se conectar à conta de anúncio. Contas do [!DNL ChatGPT Ads] não usam autenticação pop-up.
+
+**[!UICONTROL Search, Social, & Commerce Tracking]> [!UICONTROL Enable Tracking]:** (somente contas [!DNL ChatGPT Ads]) Define se o rastreamento baseado em sufixo de página de aterrissagem deve ser habilitado. O rastreamento de novas contas está desativado por padrão. Você também pode configurar o rastreamento para campanhas individuais na [guia da campanha [!UICONTROL Campaign Tracking]](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md).
+
+Para especificar parâmetros adicionais de URL da página de aterrissagem, use o [nível de campanha [!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md) ou o [nível de grupo de anúncios [!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md).
+
+>[!NOTE]
+>
+>Para [!DNL ChatGPT Ads], essa configuração de rastreamento é separada da criação de [pixels](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md) e [eventos de conversão](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md). Para enviar dados de campanha para [!DNL Adobe Analytics], selecione também os conjuntos de relatórios na guia [[!UICONTROL Set up Adobe Analytics]](#adobe-analytics).
 
 **[Detalhes de Logon]:** (somente contas [!DNL Yandex]) As credenciais de conta a serem usadas:
 
@@ -298,6 +310,8 @@ As configurações da conta variam de acordo com a rede de anúncios. Talvez voc
 
 ## Guia [!UICONTROL Setup Tracking]
 
+*Não disponível para contas [!DNL ChatGPT Ads]. Em vez disso, configure o rastreamento na [[!UICONTROL Enter Account Details] guia ](#account-details).*
+
 <!-- This should be the name of the whole left side of options -- they're all enabled/disabled depending on whether you enable our tracking -->
 
 **[!UICONTROL Search, Social, & Commerce Tracking]:** Habilita ou não o rastreamento usando o serviço de rastreamento de conversão do Adobe Advertising. Esse método gera IDs exclusivas de rastreamento de cliques e redireciona os usuários para o servidor do Adobe Advertising para fins de rastreamento antes de enviá-los para a página inicial do cliente. Esse método tem opções de rastreamento padrão que você pode personalizar opcionalmente e também pode especificar parâmetros para anexar a cada URL.
@@ -320,7 +334,7 @@ Para habilitar este recurso, ative **[Habilitar o rastreamento]**.
 >* Se você alternar de [!UICONTROL Standard] para [!UICONTROL Token], ou vice-versa, será necessário regenerar as URLs de rastreamento da conta.
 >* Você pode substituir a configuração no nível da conta no nível da campanha.
 
-**[!UICONTROL Auto Update]:** (Quando o rastreamento de Pesquisa, Social e Commerce está habilitado) Padroniza as URLs de rastreamento para compatibilidade entre navegadores e servidores. O Search, Social e Commerce faz o upload do seguinte automaticamente para a rede de publicidade durante a próxima sincronização: (a) Parâmetros de rastreamento de Search, Social e Commerce para modelos de rastreamento e os mesmos parâmetros anexados aos URLs finais ou (b) novos URLs de destino incorporados ao código de rastreamento do Search, Social e Commerce. Para anunciantes com uma [integração Adobe Advertising-Adobe Analytics](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html?lang=pt-BR) e uma configuração de ID AMO do lado do servidor (s_kwcid), o carregamento também inclui [parâmetros de ID do AMO](/help/integrations/analytics/ids.md#amo-id) para suas contas do [!DNL Google Ads] e do [!DNL Microsoft Advertising]. A configuração padrão no nível da conta é herdada das configurações de rastreamento do anunciante. Você pode substituir a configuração no nível da conta no nível da campanha.
+**[!UICONTROL Auto Update]:** (Quando o rastreamento de Pesquisa, Social e Commerce está habilitado) Padroniza as URLs de rastreamento para compatibilidade entre navegadores e servidores. O Search, Social e Commerce faz o upload do seguinte automaticamente para a rede de publicidade durante a próxima sincronização: (a) Parâmetros de rastreamento de Search, Social e Commerce para modelos de rastreamento e os mesmos parâmetros anexados aos URLs finais ou (b) novos URLs de destino incorporados ao código de rastreamento do Search, Social e Commerce. Para anunciantes com uma [integração Adobe Advertising-Adobe Analytics](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html) e uma configuração de ID AMO do lado do servidor (s_kwcid), o carregamento também inclui [parâmetros de ID do AMO](/help/integrations/analytics/ids.md#amo-id) para suas contas do [!DNL Google Ads] e do [!DNL Microsoft Advertising]. A configuração padrão no nível da conta é herdada das configurações de rastreamento do anunciante. Você pode substituir a configuração no nível da conta no nível da campanha.
 
 Os URLs de rastreamento são atualizados diariamente apenas para entidades que estão fora de sincronia (ou seja, novas entidades que foram adicionadas e entidades existentes cujas propriedades foram alteradas). Portanto, se você alterar essa configuração de desativado para ativado para um anunciante/conta/campanha existente, os URLs de rastreamento não serão atualizados para entidades existentes que já estão em sincronia. Para adicionar rastreamento aos URLs de entidades existentes em sincronia, entre em contato com a equipe de conta da Adobe e solicite um processo de sincronização manual e único. O processo de upload automático lida com alterações futuras.
 
@@ -365,11 +379,13 @@ As contas que usam o rastreamento de cliques do Adobe Advertising devem incluir 
 >* O modelo de rastreamento no nível mais granular substitui os valores em todos os níveis superiores. Por exemplo, se as configurações da conta e as configurações de palavra-chave incluírem um valor, o valor da palavra-chave será aplicado.
 >* Se você atualizar um modelo de rastreamento no nível de anúncio, link do site ou palavra-chave, os anúncios relevantes serão reenviados para revisão. É possível atualizar os modelos de rastreamento nos níveis de conta, campanha ou grupo de anúncios sem reenviar os anúncios para aprovação.
 
-## Guia [!UICONTROL Set up Adobe Analytics]
+## Guia [!UICONTROL Set up Adobe Analytics] {#adobe-analytics}
 
 Estas configurações estão disponíveis para anunciantes com uma [[!DNL Adobe Analytics for Advertising] integração](/help/integrations/analytics/overview.md).
 
 **[!UICONTROL Adobe Analytics Report Suite]:** (opcional) um ou mais conjuntos de relatórios do Analytics para os quais Search, Social e Commerce enviam dados coletados da rede de publicidade, incluindo classificações de entidade e dados de cliques da conta. Este recurso está disponível somente para redes de anúncios com suporte.<!-- What are the repercussions of changing the suites? Timing of updated data? -->
+
+Para contas do [!DNL ChatGPT Ads], selecione os conjuntos de relatórios para receber dados de campanha e ative **[!UICONTROL Enable Tracking]** na guia [[!UICONTROL Enter Account Details]](#account-details).
 
 Para que os dados apareçam nos conjuntos de relatórios, (a) o recurso de ID AMO do lado do servidor deve ser configurado para a conta ou (b) a configuração no nível do anunciante como &quot;[!UICONTROL Enable Advertising reporting in Analytics]&quot; deve ser habilitada. Além disso, a conta [!DNL Analytics] do anunciante deve ser configurada para receber dados do Search, Social e Commerce. Para obter mais informações, entre em contato com a equipe de conta da Adobe.
 

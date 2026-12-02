@@ -310,7 +310,7 @@ Para especificar parâmetros adicionais de URL da página de aterrissagem, use o
 
 ## Guia [!UICONTROL Setup Tracking]
 
-*Não disponível para contas [!DNL ChatGPT Ads]. Em vez disso, configure o rastreamento na [[!UICONTROL Enter Account Details] guia ](#account-details).*
+*Não disponível para contas [!DNL ChatGPT Ads]. Em vez disso, configure o rastreamento na [[!UICONTROL Enter Account Details] guia &#x200B;](#account-details).*
 
 <!-- This should be the name of the whole left side of options -- they're all enabled/disabled depending on whether you enable our tracking -->
 

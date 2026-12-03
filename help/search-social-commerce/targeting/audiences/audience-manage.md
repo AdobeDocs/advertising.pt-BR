@@ -212,7 +212,7 @@ Um público-alvo [!DNL Google Ads] separado foi criado para cada segmento [!DNL 
 
    1. Peça a um administrador ou gerente de conta do [!DNL Adobe] para habilitar os públicos-alvo de correspondência do cliente para o anunciante.
 
-   1. Implemente o [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html){target="_blank"} versão 2.0 ou superior.
+   1. Implemente o [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=pt-BR){target="_blank"} versão 2.0 ou superior.
 
    1. Implante a seguinte tag o mais alto possível nas páginas da Web do anunciante nas quais o público-alvo deve ser rastreado:
 

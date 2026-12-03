@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 381a983bb0dd81bdf7eb169c5630cee59a127f42
 workflow-type: tm+mt
-source-wordcount: '1539'
+source-wordcount: '1660'
 ht-degree: 0%
 ---
 # Gerenciar campanhas publicitárias conversacionais, grupos de anúncios e anúncios de [!DNL ChatGPT Ads]
@@ -120,6 +120,14 @@ Para uma campanha com o objetivo [!UICONTROL Conversions], primeiro [crie um eve
 * As campanhas com o objetivo [!UICONTROL Conversions] exigem um evento para serem otimizadas. Você não pode alterar o evento depois de criar a campanha.
 
 * Campanhas com o objetivo [!UICONTROL Reach] ou [!UICONTROL Clicks] podem, opcionalmente, rastrear vários eventos. É possível alterar os eventos selecionados posteriormente.
+
+**[!UICONTROL Enable Tracking]:** Define se o rastreamento baseado em sufixo de página de aterrissagem deve ser habilitado para a campanha. As novas campanhas usam a [configuração de rastreamento da conta](account-manage.md#account-settings) por padrão. Você pode alterar a configuração de rastreamento de uma campanha individual.
+
+Quando você habilita o rastreamento, o DSP gerencia o parâmetro de rastreamento `ef_id` no sufixo da página de aterrissagem que envia para [!DNL OpenAI]. Para contas com uma integração do Adobe Analytics, o DSP também gerencia o parâmetro da ID do AMO (`s_kwcid`). Para a medição do Adobe Analytics, você pode confirmar os conjuntos de relatórios [!DNL Analytics] para os quais os dados da conta [!DNL ChatGPT Ads] são enviados em [as configurações da conta](account-manage.md#account-settings).
+
+A configuração [!UICONTROL Enable Tracking] é separada do pixel de rastreamento [!DNL OpenAI] e dos eventos de conversão.
+
+**[!UICONTROL Landing page suffix]:** (Opcional) Parâmetros adicionais a serem acrescentados à URL da página de aterrissagem, como `utm_source=chatgpt&utm_medium=cpc`. Inserir parâmetros como `key=value` pares separados por `&`, sem um `?` ou `&` à esquerda e sem espaços.
 
 **[!UICONTROL Locations]:** (Opcional) Um ou mais países, estados ou cidades a serem alvos. Para direcionar todos os locais compatíveis, exceto exclusões, deixe essa configuração vazia. Para localizar um local, insira pelo menos dois caracteres no nome e selecione o local nos resultados da pesquisa.
 
@@ -285,6 +293,7 @@ Exibe novamente a lista de campanhas, grupos de anúncios ou anúncios quando ou
 
 >[!MORELIKETHIS]
 >
+>* [Sobre [!DNL ChatGPT Ads] no DSP](about.md)
 >* [Gerenciar contas de anúncios conversacionais](account-manage.md)
 >* [Criar um evento de conversão](conversion-event-create.md)
 >* [Gerenciar públicos-alvo personalizados](audience-manage.md)

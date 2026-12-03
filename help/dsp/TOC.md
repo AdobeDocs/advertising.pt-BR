@@ -4,9 +4,9 @@ user-guide-title: Manual da Advertising DSP
 user-guide-description: Saiba mais sobre as principais funcionalidades, tarefas, configurações e outros recursos necessários para gerenciar, otimizar e relatar suas estratégias de anúncio de exibição usando a Advertising DSP.
 breadcrumb-title: Manual de DSP
 index: true
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
 workflow-type: tm+mt
-source-wordcount: '1135'
+source-wordcount: '1137'
 ht-degree: 3%
 ---
 
@@ -110,6 +110,7 @@ ht-degree: 3%
   + [Perguntas frequentes sobre o gerenciamento de campanhas](/help/dsp/campaign-management/faq-campaign-management.md)
   + [Perguntas frequentes sobre vídeo universal](/help/dsp/campaign-management/faq-universal-video.md)
 + Anúncios de conversa (Beta) {#conversational-ads}
+  + [Sobre o  [!DNL ChatGPT Ads] in DSP](/help/dsp/campaign-management/conversational-ads/about.md)
   + [Gerenciar  [!DNL ChatGPT] contas de anúncios conversacionais](/help/dsp/campaign-management/conversational-ads/account-manage.md)
   + [Gerenciar [!DNL ChatGPT] campanhas de anúncios conversacionais, grupos de anúncios e anúncios](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)
   + [Criar um pixel de rastreamento para  [!DNL ChatGPT Ads]](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md)

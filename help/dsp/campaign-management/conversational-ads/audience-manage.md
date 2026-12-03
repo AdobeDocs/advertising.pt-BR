@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
 workflow-type: tm+mt
-source-wordcount: '400'
+source-wordcount: '402'
 ht-degree: 0%
 ---
 # Gerenciar públicos-alvo personalizados para [!DNL ChatGPT Ads]
@@ -83,5 +83,6 @@ A exclusão de um público-alvo o arquiva em [!DNL OpenAI]. Não é possível de
 
 >[!MORELIKETHIS]
 >
+>* [Sobre [!DNL ChatGPT Ads] no DSP](about.md)
 >* [Gerenciar campanhas de anúncios conversacionais](campaign-manage.md)
 >* [Gerenciar contas de anúncios conversacionais](account-manage.md)

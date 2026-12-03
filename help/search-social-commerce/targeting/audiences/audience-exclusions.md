@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: cab5e6126ed2f5a2a5a5e2c67a56f54f98363129
 workflow-type: tm+mt
-source-wordcount: '288'
+source-wordcount: '458'
 ht-degree: 0%
 ---
 # Gerenciar exclusões de público para [!DNL Google Ads] e [!DNL Microsoft Advertising]
@@ -31,6 +31,8 @@ ht-degree: 0%
 
 Uma exclusão de público-alvo impede que os anúncios em uma campanha ou grupo de anúncios sejam exibidos aos usuários em um [público-alvo](audience-manage.md) específico.
 
+Não é possível editar uma exclusão de público-alvo existente nesta visualização.
+
 Para contas do [!DNL Google Ads], você pode excluir qualquer tipo de público-alvo. Para contas do [!DNL Microsoft Advertising], você pode excluir somente públicos de remarketing dinâmicos.
 
 >[!NOTE]
@@ -41,51 +43,45 @@ Para contas do [!DNL Google Ads], você pode excluir qualquer tipo de público-a
 
 A exibição [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Exclusions] lista as exclusões de público-alvo na exibição filtrada para o anunciante selecionado.
 
-A visualização dos dados requer a permissão [!UICONTROL View Audiences]. Selecionar linhas e excluir exclusões com suporte requer a permissão [!UICONTROL Edit Audience Exclusions].
+A visualização dos dados requer a permissão [!UICONTROL View Audiences]. Criar exclusões, selecionar linhas e excluir exclusões com suporte exigem a permissão [!UICONTROL Edit Audience Exclusions].
 
 ### Ações disponíveis
 
-<!--
-Restricted to internal beta users:
-
-* [Configure audience exclusions](#audience-exclusions-create)
--->
+* [Configurar exclusões de público](#audience-exclusions-create)
 
 * [Excluir exclusões de público](#audience-exclusions-delete)
 
 * [Copiar todos os dados nas linhas selecionadas para a área de transferência](#copy-to-clipboard)
 
-<!--
-Restricted to internal beta users: audience exclusion creation.
+## Configurar exclusões de público {#audience-exclusions-create}
 
-## Configure audience exclusions {#audience-exclusions-create}
+Criar exclusões requer a permissão [!UICONTROL Edit Audience Exclusions].
 
-Creating exclusions requires the [!UICONTROL Edit Audience Exclusions] permission in addition to internal beta access.
+1. No menu principal, clique em **[!UICONTROL Targeting]>[!UICONTROL Audiences]** e depois clique na guia **[!UICONTROL Exclusions]**.
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Exclusions]** tab.
+1. Clique em **[!UICONTROL Create Exclusion]**.
 
-1. Click **[!UICONTROL Create Exclusion]**.
+1. Em **[!UICONTROL Basic Settings]**, selecione a rede de publicidade e a conta.
 
-1. In **[!UICONTROL Basic Settings]**, select the ad network and account.
+1. Select um ou mais públicos-alvo da conta. Você pode pesquisar na lista.
 
-1. Select one or more audiences from the account. You can search the list.
+   [!DNL Google Ads] públicos-alvo de correspondência do cliente estão disponíveis somente para campanhas de pesquisa e compras.
 
-   [!DNL Google Ads] customer match audiences are available only for search and shopping campaigns.
+1. O Select deve incluir pelo menos uma campanha ou grupo de anúncios do qual excluir os públicos-alvo:
 
-1. Select the campaigns or ad groups from which to exclude the audiences:
+   * Para selecionar uma campanha, clique no círculo de seleção ao lado dela na coluna **[!UICONTROL Campaigns]**.
 
-   * Select each applicable campaign or ad group for exclusion.
+   * Para selecionar grupos de anúncios individuais, clique na seta ao lado de uma campanha para exibir a coluna **[!UICONTROL Adgroups]** e, em seguida, clique no círculo de seleção ao lado de cada grupo de anúncios aplicável.
 
-   * To view a campaign's ad groups, expand the campaign.
+   * Para localizar campanhas ou grupos de anúncios específicos, clique no ícone de filtro no cabeçalho da coluna aplicável e insira o texto de pesquisa.
 
-   * Use the list's search controls to find specific campaigns or ad groups.
+   Suas seleções aparecem em **[!UICONTROL Excluded]** na área **[!UICONTROL Selection]**. Você pode selecionar campanhas e seus grupos de anúncios independentemente.
 
-1. Click **[!UICONTROL Review and Save]**.
+1. Clique em **[!UICONTROL Review and Save]**.
 
-1. Review the selections. To make changes, click **[!UICONTROL Edit]** in the applicable section.
+1. Revise as seleções. Para fazer alterações, clique em **[!UICONTROL Edit]** na seção aplicável.
 
-1. Click **[!UICONTROL Create]**.
--->
+1. Clique em **[!UICONTROL Create]**.
 
 ## Excluir exclusões de público {#audience-exclusions-delete}
 

@@ -14,14 +14,16 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '840'
+source-wordcount: '869'
 ht-degree: 0%
 ---
 # Gerar variações de criações flexíveis do HTML5
 
 Use o [!UICONTROL Ad Variations Generator] para criar novas variações de um criativo flexível do HTML5. O assistente de IA gera e refina títulos, CTAs, imagens, cores e muito mais, e pode criar novas variantes de tamanho em uma única sessão. Salve as variações resultantes como novos anúncios padrão na biblioteca criativa.
+
+Esse fluxo de trabalho gera variações das solicitações de bate-papo. Para agir em recomendações de elementos de anúncio baseadas em desempenho, que usam um fluxo de trabalho diferente, consulte [Recomendações baseadas em desempenho para anúncios padrão](/help/creative/experiences/experience-performance-based-recommendations.md)*.
 
 >[!NOTE]
 >
@@ -82,7 +84,7 @@ A ação é desativada quando o criativo não tem a referência interna do model
 
 1. (Opcional) Use a barra de ferramentas da tela de desenho para revisar os anúncios gerados:
 
-   * **[!UICONTROL Brand]:** Selecione ou altere o perfil de marca aplicado à sessão.
+   * **[!UICONTROL Brand]:** Select ou altere o perfil de marca aplicado à sessão.
    * **[!UICONTROL Zoom in]** / **[!UICONTROL Zoom out]:** Ajuste o nível de zoom da tela.
    * **[!UICONTROL Fit to screen]:** Redefinir o modo de exibição para mostrar todos os tamanhos.
    * **[!UICONTROL Replay animations]:** Reproduzir animações de modelo.

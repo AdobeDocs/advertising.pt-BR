@@ -21,9 +21,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1244'
+source-wordcount: '1251'
 ht-degree: 0%
 ---
 # Personalize a otimização criativa e o agendamento de uma experiência com direcionamento de árvore de decisão
@@ -44,7 +44,7 @@ Você pode definir essas configurações diretamente na tela do editor orientado
 
 * **[!UICONTROL Algorithmic]:** mostra as variantes de anúncios mais eficazes com mais frequência, com base em uma meta de otimização especificada, como a taxa de cliques ou uma meta personalizada de Advertising DSP.
 
-* **[!UICONTROL Sequence] (editor orientado por IA) ou [!UICONTROL Sequencing] (editor manual):** Mostra os pacotes criativos associados em uma ordem especificada, com um número especificado de impressões para cada pacote na sequência. Por padrão, os pacotes são sequenciados na ordem em que foram adicionados à experiência. Os tamanhos dos anúncios exibidos são determinados pelo inventário disponível. O pacote final pode servir indefinidamente (o padrão) ou a sequência pode retornar ao primeiro pacote.
+* **[!UICONTROL Sequence](editor orientado por IA) ou [!UICONTROL Sequencing] (editor manual):** Mostra os pacotes criativos associados em uma ordem especificada, com um número especificado de impressões para cada pacote na sequência. Por padrão, os pacotes são sequenciados na ordem em que foram adicionados à experiência. Os tamanhos dos anúncios exibidos são determinados pelo inventário disponível. O pacote final pode servir indefinidamente (o padrão) ou a sequência pode retornar ao primeiro pacote.
 
   Por exemplo, uma sequência pode servir variantes de anúncio do Pacote 1 para três impressões, Pacote 2 para uma impressão e Pacote 3 para duas impressões e, em seguida, repetir. Sem looping, o Pacote 3 continua a servir indefinidamente.
 
@@ -62,11 +62,11 @@ Quando o agendamento criativo está desativado, as configurações de otimizaç�
 
 1. Desabilitar **[!UICONTROL Schedule]**.
 
-1. Selecione o tipo de rotação criativa e defina suas configurações:
+1. O Select exibe o tipo de rotação criativa e define suas configurações:
 
    * **[!UICONTROL Weighted]:** Insira o peso relativo para cada linha do pacote. Os pesos devem totalizar 100. Para distribuir pesos igualmente, clique em **[!UICONTROL Apply equal weight]**.
 
-   * **[!UICONTROL Algorithmic]:** Selecione uma opção **[!UICONTROL Optimization goals]**. Se você escolher um objetivo personalizado, selecione a [meta personalizada do Advertising DSP](/help/dsp/optimization/custom-goal.md) existente em **[!UICONTROL Custom objective]**.
+   * **[!UICONTROL Algorithmic]:** Select uma opção **[!UICONTROL Optimization goals]**. Se você escolher um objetivo personalizado, selecione a [meta personalizada do Advertising DSP](/help/dsp/optimization/custom-goal.md) existente em **[!UICONTROL Custom objective]**.
 
    * **[!UICONTROL Sequence]:** Arraste os pacotes na ordem desejada e insira o número de impressões para cada sequência. Habilite **[!UICONTROL Keep in loop]** para repetir a sequência ou deixe-a desabilitada para definir as impressões do último pacote como **[!UICONTROL Infinite]**.
 
@@ -90,7 +90,7 @@ Quando o agendamento criativo está desativado, as configurações de otimizaç�
 
 1. Desabilitar **[!UICONTROL Schedule]**.
 
-1. Selecione o tipo de rotação criativa para variantes de anúncios nos pacotes associados:
+1. O Select exibe o tipo de rotação criativa para variantes de anúncios nos pacotes associados:
 
    * *[!UICONTROL Weighted]:* Insira o peso de cada pacote como uma porcentagem. Para aplicar pesos iguais a todos os pacotes associados, clique em (![Aplicar peso igual](/help/creative/assets/apply-equal-weight.png "Aplicar peso igual")). Os pesos de todos os pacotes selecionados devem somar 100.
 
@@ -120,7 +120,7 @@ Ao usar o agendamento, você deve agendar pacotes pela duração da experiência
 
 1. Abra a guia **[!UICONTROL Creative optimisation]** e habilite **[!UICONTROL Schedule]**.
 
-1. Selecione o **[!UICONTROL Timezone]** para o cronograma.
+1. Select o **[!UICONTROL Timezone]** para o agendamento.
 
 1. Para o primeiro agendamento:
 
@@ -128,11 +128,11 @@ Ao usar o agendamento, você deve agendar pacotes pela duração da experiência
 
    1. Especifique as datas e horas de início e término.
 
-   1. Selecione o tipo de rotação criativa e defina suas configurações:
+   1. O Select exibe o tipo de rotação criativa e define suas configurações:
 
       * **[!UICONTROL Weighted]:** Insira o peso relativo para cada linha do pacote na agenda. Os pesos devem totalizar 100. Para distribuir pesos igualmente, clique em **[!UICONTROL Apply equal weight]**.
 
-      * **[!UICONTROL Algorithmic]:** Selecione uma opção **[!UICONTROL Optimization goals]**. Se você escolher um objetivo personalizado, selecione a [meta personalizada do Advertising DSP](/help/dsp/optimization/custom-goal.md) existente em **[!UICONTROL Custom objective]**.
+      * **[!UICONTROL Algorithmic]:** Select uma opção **[!UICONTROL Optimization goals]**. Se você escolher um objetivo personalizado, selecione a [meta personalizada do Advertising DSP](/help/dsp/optimization/custom-goal.md) existente em **[!UICONTROL Custom objective]**.
 
       * **[!UICONTROL Sequence]:** Arraste os pacotes na ordem desejada e insira o número de impressões para cada sequência. Habilite **[!UICONTROL Keep in loop]** para repetir a sequência ou deixe-a desabilitada para definir as impressões do último pacote como **[!UICONTROL Infinite]**.
 
@@ -166,7 +166,7 @@ Ao usar o agendamento, você deve agendar pacotes pela duração da experiência
 
    1. Especifique a data e hora de início e a data e hora de término para o cronograma.
 
-   1. Selecione o tipo de rotação criativa:
+   1. Select o tipo de rotação criativa:
 
       * *[!UICONTROL Weighted]:* Insira o peso de cada pacote como uma porcentagem. Para aplicar pesos iguais a todos os pacotes no agendamento, clique em (![Aplicar peso igual](/help/creative/assets/apply-equal-weight.png "Aplicar peso igual")). Os pesos de todos os pacotes selecionados devem somar 100.
 
@@ -188,7 +188,7 @@ Ao usar o agendamento, você deve agendar pacotes pela duração da experiência
 
    1. Especifique as datas de início e término do cronograma.
 
-   1. Selecione o tipo de rotação criativa:
+   1. Select o tipo de rotação criativa:
 
       * *[!UICONTROL Weighted]:* Insira o peso de cada pacote como uma porcentagem. Os pesos de todos os pacotes selecionados devem somar 100.
 
@@ -212,6 +212,7 @@ As etapas a seguir se aplicam a ambos os editores.
 
 >[!MORELIKETHIS]
 >
+>* [Salvar e atribuir anúncios gerados a partir de recomendações](experience-performance-based-recommendations.md#save-targeted)
 >* [Atribuir e cancelar atribuição de pacotes criativos a um nó final em uma experiência](/help/creative/experiences/experience-assign-creative-bundles.md)
 >* [Personalizar as URLs de rastreamento para criações](/help/creative/experiences/experience-tracking-urls-targeting.md)
 >* [Exibir o log de alterações para uma experiência](/help/creative/experiences/experience-view-change-log.md)

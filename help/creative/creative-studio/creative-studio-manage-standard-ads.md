@@ -11,14 +11,16 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1263'
+source-wordcount: '1297'
 ht-degree: 0%
 ---
 # Gerenciar anúncios padrão em [!UICONTROL Creative Studio]
 
 A guia **[!UICONTROL Creatives]** em [!UICONTROL Creative Studio] é sua biblioteca de anúncios de exibição padrão gerados de modelos. Aqui é possível criar anúncios usando o [!UICONTROL Ad Variations Generator], editar anúncios salvos, gerar novas variações de um anúncio existente, exibir o log de alterações, duplicar, baixar e excluir.
+
+Os workflows abaixo usam suas solicitações de chat para gerar conteúdo de anúncio. Para gerar variações com base em recomendações de elementos de anúncio baseadas em desempenho, que usam um fluxo de trabalho diferente, consulte &quot;[Recomendações baseadas em desempenho para anúncios padrão](/help/creative/experiences/experience-performance-based-recommendations.md).&quot;
 
 ## Criar anúncios padrão {#create-standard-ads}
 
@@ -88,7 +90,7 @@ Pelo menos um modelo de anúncio de exibição deve existir na biblioteca de mod
 
 1. (Opcional) Use a barra de ferramentas da tela de desenho para revisar os anúncios gerados:
 
-   * **[!UICONTROL Brand]:** Selecione ou altere o perfil de marca aplicado à sessão.
+   * **[!UICONTROL Brand]:** Select ou altere o perfil de marca aplicado à sessão.
    * **[!UICONTROL Zoom in]** / **[!UICONTROL Zoom out]:** Ajuste o nível de zoom da tela.
    * **[!UICONTROL Fit to screen]:** Redefinir o modo de exibição para mostrar todos os tamanhos.
    * **[!UICONTROL Replay animations]:** Reproduzir animações de modelo.
@@ -138,7 +140,7 @@ Pelo menos um modelo de anúncio de exibição deve existir na biblioteca de mod
    * **[!UICONTROL Language]:** (Obrigatório) O idioma do conteúdo do anúncio.
    * **[!UICONTROL Creative Size]:** (Somente leitura) As dimensões de anúncio.
    * **Marcas de clique:** Se o modelo definir marcas de clique, cada marca de clique aparecerá como um campo obrigatório rotulado com o nome da marca. Insira o URL de destino de click-through para cada tag.
-   * **[!UICONTROL Label]:** Rótulos (opcionais) para organizar criações. Selecione rótulos existentes ou insira uma nova marca e clique em **[!UICONTROL Add tag].**
+   * **[!UICONTROL Label]:** Rótulos (opcionais) para organizar criações. Select rótulos existentes ou insira uma nova marca e clique em **[!UICONTROL Add tag].**
 
    Guia **[!UICONTROL Attributes]**:
 

@@ -3,9 +3,9 @@ role: User
 user-guide-title: Guia do Advertising Creative
 user-guide-description: Saiba mais sobre as principais funcionalidades, tarefas, configurações e outros recursos necessários para usar o Advertising Creative.
 breadcrumb-title: Guia do Criative
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: 90e7dc2014ec938f64e120c31ab8467ce30b3ff7
 workflow-type: tm+mt
-source-wordcount: '440'
+source-wordcount: '446'
 ht-degree: 4%
 ---
 
@@ -51,6 +51,7 @@ ht-degree: 4%
     + [Gerenciar pacotes criativos](/help/creative/creative-libraries/bundle-manage.md)
 + Experiências de anúncio {#creative-experiences}
   + [Sobre experiências no Advertising Creative](/help/creative/experiences/experience-about.md)
+  + [Recomendações baseadas em desempenho para anúncios padrão](/help/creative/experiences/experience-performance-based-recommendations.md)
   + Experiências com direcionamento {#experience-targeted}
     + [O layout da árvore de decisão](/help/creative/experiences/experience-decision-tree.md)
     + [Criar uma experiência com direcionamento](/help/creative/experiences/experience-create-targeting.md)

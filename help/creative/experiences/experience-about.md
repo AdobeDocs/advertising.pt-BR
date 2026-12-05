@@ -25,9 +25,9 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: b9ba09022f2808d5e88bc5f0c62978866c48b7c0
 workflow-type: tm+mt
-source-wordcount: '1242'
+source-wordcount: '1313'
 ht-degree: 0%
 ---
 # Sobre as experiências no Advertising Creative 2.0
@@ -97,9 +97,17 @@ Os seguintes dados de desempenho estão disponíveis:
 
 * Para monitorar o desempenho em suas experiências, crie um [Relatório criativo personalizado](/help/creative/reports/report-manage.md).
 
+## Recomendações baseadas em desempenho {#recommendations}
+
+<!-- May need to add:  When the feature is enabled for your account, t -->
+
+A coluna **[!UICONTROL Recommendations]** na exibição **[!UICONTROL Experiences]** abre sugestões para alterar elementos individuais em anúncios padrão. Revise as alterações sugeridas e o impacto projetado em seus indicadores-chave de desempenho, baixe recomendações ou gere variações de criações de exibição flexíveis qualificadas do HTML5.
+
+As recomendações não alteram automaticamente as configurações de anúncios ou rotação criativa. Depois de salvar os anúncios gerados, atribua os novos criativos ou pacotes à experiência. Consulte [Recomendações baseadas em desempenho para anúncios padrão](experience-performance-based-recommendations.md).
+
 ## Indicadores de alerta
 
-Uma coluna &quot;[!UICONTROL Alerts]&quot; indica quando uma experiência, ou qualquer criança que tenha uma criação sob ela, tem um problema. Um ícone do [!UICONTROL Pulse Panel] à direita da barra de ferramentas indica se há alertas disponíveis para a experiência, incluindo qualquer um dos elementos de criação secundários. Consulte &quot;[Exibir alertas](/help/creative/reports/alerts-view.md)&quot; para obter mais informações.
+Uma coluna [!UICONTROL Alerts] indica quando uma experiência, ou qualquer criança que tenha um criativo sob ela, tem um problema. Um ícone do [!UICONTROL Pulse Panel] à direita da barra de ferramentas indica se há alertas disponíveis para a experiência, incluindo qualquer um dos elementos de criação secundários. Consulte &quot;[Exibir alertas](/help/creative/reports/alerts-view.md)&quot; para obter mais informações.
 
 ## Status da experiência {#experience-statuses}
 

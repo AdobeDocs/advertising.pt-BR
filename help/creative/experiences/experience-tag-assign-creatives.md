@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '272'
+source-wordcount: '279'
 ht-degree: 0%
 ---
 # Atribuir criativos a uma tag de anúncio para experiências sem direcionamento
@@ -46,7 +46,7 @@ Posteriormente, você poderá [personalizar as URLs de rastreamento](experience-
 
 1. Mantenha o cursor sobre a linha da marca de anúncio aplicável e clique em **[!UICONTROL + Add Creatives]**. <!-- Tag Manager has only a list view, but no card view, as of 2/2. -->
 
-1. Marque a caixa de seleção ao lado de cada criativo a ser adicionado.
+1. Marque a caixa de seleção ao lado de cada criativo a ser adicionado ao Select.
 
    Somente criativos do tipo criativo relevante para a experiência (padrão ou dinâmico) são listados.
 
@@ -57,6 +57,7 @@ Posteriormente, você poderá [personalizar as URLs de rastreamento](experience-
 1. (Opcional) [Personalizar a otimização criativa e o agendamento para os criadores](experience-optimization-scheduling-no-targeting.md).
 
 >[!MORELIKETHIS]
+>* [Salvar e atribuir anúncios gerados a partir de recomendações](experience-performance-based-recommendations.md#save-nontargeted)
 >* [Crie manualmente uma marca de anúncio para um tamanho criativo aplicável](experience-tag-create-manually.md)
 >* [Personalizar as URLs de rastreamento para as criações](experience-tracking-urls-no-targeting.md).
 >* [Personalizar a otimização criativa e o agendamento para as criações](experience-optimization-scheduling-no-targeting.md)

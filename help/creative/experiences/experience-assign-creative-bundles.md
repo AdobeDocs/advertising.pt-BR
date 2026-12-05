@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '453'
+source-wordcount: '460'
 ht-degree: 0%
 ---
 # Atribuir e cancelar atribuição de pacotes criativos a um nó final em uma experiência
@@ -86,6 +86,7 @@ As etapas a seguir se aplicam a ambos os editores. Salvar a caixa de diálogo do
 
 >[!MORELIKETHIS]
 >
+>* [Salvar e atribuir anúncios gerados a partir de recomendações](experience-performance-based-recommendations.md#save-targeted)
 >* [Adicionar um nó de destino ao nível final](experience-target-node-add-final.md)
 >* [Inserir um nó de destino entre nós](experience-target-node-add-inner.md)
 >* [Adicionar um nó de destino irmão entre nós](experience-target-node-add-sibling.md)

@@ -27,16 +27,16 @@ topic_v2:
     internal-label: Data and analytics
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 56eaf612b54359ef000577c2e0744d5a94d96345
 workflow-type: tm+mt
-source-wordcount: '427'
+source-wordcount: '371'
 ht-degree: 0%
 ---
 # Por que os dados do canal podem variar entre o Adobe Advertising e o [!DNL Marketing Channels]
 
 *Anunciantes com apenas uma integração Adobe Advertising-Adobe Analytics*
 
-Uma pergunta comum dos usuários que estão aprendendo sobre a integração do Adobe Advertising e dos conjuntos de dados do [!DNL Marketing Channels] é &quot;O que causa a variação nos dados entre a ID do AMO e o [!DNL Marketing Channels]?&quot; Ou, às vezes, &quot;Por que os dados são quebrados? Preciso que todas as métricas correspondam aos relatórios.&quot; Felizmente, as discrepâncias não indicam que os dados estão &quot;quebrados&quot;, e as discrepâncias são esperadas e até desejadas. Vamos ver por que a integração foi projetada dessa maneira.
+As diferenças entre os conjuntos de dados são esperadas e não indicam necessariamente um problema de dados.
 
 Os dois conjuntos de dados têm casos de uso principais diferentes:
 

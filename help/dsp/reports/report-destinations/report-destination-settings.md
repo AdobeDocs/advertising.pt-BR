@@ -20,9 +20,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b0e8b6ae241735d4714ec7fe2eaf8f1898d57c93
+source-git-commit: d5a6146a6904947286f570f9acf0566b21d5b909
 workflow-type: tm+mt
-source-wordcount: '268'
+source-wordcount: '486'
 ht-degree: 0%
 ---
 # Configurações de destino do relatório
@@ -60,6 +60,24 @@ Os detalhes necessários para destinos que não são de relatório de email vari
 **[!UICONTROL Password]:** A senha para entrar no servidor.
 
 **[!UICONTROL Path (Optional)]:** O caminho do servidor para o qual os arquivos são carregados.
+
+## [!UICONTROL Google Sheets] {#google-sheets}
+
+**[!UICONTROL Name]:** Um nome para ajudá-lo a identificar o destino.
+
+**[!UICONTROL GCP Key (JSON content)]:** O conteúdo completo da chave JSON para a conta de serviço [!DNL Google Cloud] usada para a entrega do relatório, não um nome de arquivo ou caminho. A chave deve ser uma chave de conta de serviço válida aceita por [!DNL Google]. Quando você salva o destino, o DSP valida a chave com [!DNL Google], mas não verifica o acesso à planilha ou planilha de destino do relatório.
+
+Expanda **[!UICONTROL How to create a GCP key]** para obter instruções sobre como habilitar [!DNL Google Sheets API], criar uma conta de serviço, baixar a chave JSON e compartilhar a planilha com a conta de serviço como *[!UICONTROL Editor]*.
+
+Compartilhe cada planilha de destino com o endereço de email da conta de serviço, que é o valor `client_email` na chave JSON, e conceda permissão para editá-la. Se você substituir a chave por credenciais para uma conta de serviço diferente, conceda à nova conta de serviço o acesso a todas as planilhas usadas pelos relatórios vinculados.
+
+Se a chave for rejeitada, verifique se o conteúdo JSON foi concluído e pergunte ao administrador do [!DNL Google Cloud] se a chave foi desabilitada, excluída ou revogada. Se a verificação [!DNL Google] atingir o tempo limite ou não estiver disponível, tente salvar novamente.
+
+>[!IMPORTANT]
+>
+>A chave JSON contém credenciais privadas. Não o inclua em relatórios, planilhas ou capturas de tela.
+
+O destino armazena somente as credenciais. Especifique a planilha e a planilha de destino nas [configurações de relatório](/help/dsp/reports/report-settings.md#google-sheets-delivery). Para obter o fluxo de trabalho completo para usar os dados entregues nos painéis [!DNL Google Data Studio], consulte &quot;[Usar dados de relatório personalizado no Google Data Studio](/help/dsp/reports/report-google-data-studio.md).&quot;
 
 ## [!UICONTROL S3]
 

@@ -13,7 +13,7 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
 workflow-type: tm+mt
 source-wordcount: '2449'
 ht-degree: 2%
@@ -27,10 +27,10 @@ ht-degree: 2%
   + [Estoque suportado](/help/search-social-commerce/introduction/supported-inventory.md)
   + Integração com o Adobe CX Enterprise {#integrations}
     + [Integração com soluções e serviços da Adobe CX Enterprise](/help/search-social-commerce/introduction/integrations.md)
-    + [Adobe [!DNL Analytics for Advertising] (link)](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html?lang=pt-BR){target="_blank"}
-    + [Integração com o Adobe Audience Manager (link)](https://experienceleague.adobe.com/docs/advertising/integrations/audience-manager/overview.html?lang=pt-BR){target="_blank"}
-  + [Suporte para a privacidade do consumidor (link)](https://experienceleague.adobe.com/docs/advertising/privacy/home.html?lang=pt-BR){target="_blank"}
-  + [Políticas e diretrizes (link)](https://experienceleague.adobe.com/pt-br/docs/advertising/policies/ad-requirements-policy){target="_blank"}
+    + [Adobe [!DNL Analytics for Advertising] (link)](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html){target="_blank"}
+    + [Integração com o Adobe Audience Manager (link)](https://experienceleague.adobe.com/docs/advertising/integrations/audience-manager/overview.html){target="_blank"}
+  + [Suporte para a privacidade do consumidor (link)](https://experienceleague.adobe.com/docs/advertising/privacy/home.html){target="_blank"}
+  + [Políticas e diretrizes (link)](https://experienceleague.adobe.com/en/docs/advertising/policies/ad-requirements-policy){target="_blank"}
 + Introdução {#getting-started}
   + [Visão geral da implementação](/help/search-social-commerce/getting-started/implemention-overview.md)
   + [Configurar campanhas e contas de rede de publicidade](/help/search-social-commerce/getting-started/campaign-implementation-overview.md)
@@ -256,8 +256,8 @@ ht-degree: 2%
     + [Recursos disponíveis para gerenciar métricas de conversão](/help/search-social-commerce/goals/conversions/conversions-about.md)
     + [Gerar e implementar uma tag de rastreamento de conversão do Adobe Advertising](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
     + [Gerenciar as métricas de conversão de um anunciante](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)
-    + [Criar um pixel [!DNL ChatGPT Ads] &#x200B;](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
-    + [Criar um evento de conversão  [!DNL ChatGPT Ads] &#x200B;](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
+    + [Criar um pixel [!DNL ChatGPT Ads] ](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
+    + [Criar um evento de conversão  [!DNL ChatGPT Ads] ](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
     + Conversões aprimoradas {#enhanced-conversions}
       + [Criar uma ação de conversão para uma  [!DNL Google Ads] conversão aprimorada para clientes potenciais](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
       + [Fazer upload de dados de conversão offline para conversões aprimoradas](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)
@@ -292,7 +292,7 @@ ht-degree: 2%
         + [Formatos de rastreamento de cliques para  [!DNL Yahoo DSP]](/help/search-social-commerce/tracking/formats-click-tracking-yahoo-display-network.md)
         + [Formatos de rastreamento de cliques para  [!DNL Yandex]](/help/search-social-commerce/tracking/formats-click-tracking-yandex.md)
       + [Parâmetros de rastreamento opcionais para URLs de rastreamento de cliques](/help/search-social-commerce/tracking/click-tracking-urls-optional-parameters.md)
-    + [Cookies do Adobe Advertising (link)](https://experienceleague.adobe.com/docs/core-services/interface/ec-cookies/cookies-advertising-cloud.html?lang=pt-BR){target="_blank"}
+    + [Cookies do Adobe Advertising (link)](https://experienceleague.adobe.com/docs/core-services/interface/ec-cookies/cookies-advertising-cloud.html){target="_blank"}
     + [O parâmetro de rastreamento da ID do AMO (s_kwcid)](/help/search-social-commerce/tracking/amo-id-tracking-parameter.md)
   + Rastreamento de conversão {#conversion-tracking}
     + [Opções de rastreamento de conversão](/help/search-social-commerce/tracking/conversion-tracking-about.md)
@@ -326,7 +326,7 @@ ht-degree: 2%
       + Adicionar contas de rede {#ad-network-accounts}
         + [Sobre contas de rede de publicidade](/help/search-social-commerce/legacy-ui/campaign-management/accounts/ad-network-account-about.md)
         + [Gerenciar contas de rede de publicidade](/help/search-social-commerce/legacy-ui/campaign-management/accounts/ad-network-account-manage.md)
-        + [Atualizar o código de rastreamento da ID do AMO para uma conta  [!DNL Google Ads] &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/accounts/update-amo-id-google.md)
+        + [Atualizar o código de rastreamento da ID do AMO para uma conta  [!DNL Google Ads] ](/help/search-social-commerce/legacy-ui/campaign-management/accounts/update-amo-id-google.md)
       + [Gerenciar contas do centro de comércio](/help/search-social-commerce/legacy-ui/campaign-management/accounts/merchant-account-manage.md)
     + [Implementar [!DNL Naver] contas somente de rastreamento](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md)
     + Gerenciar campanhas {#management}
@@ -564,7 +564,7 @@ ht-degree: 2%
           + [Configurações do feed de relatório de planilha](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-settings.md)
         + [Acesso FTP a relatórios](/help/search-social-commerce/legacy-ui/reports/automation/ftp-reports.md)
       + [Como as regras de atribuição são calculadas](/help/search-social-commerce/reports/attribution-rules.md)
-      + [Perguntas frequentes sobre relatórios personalizados](/help/search-social-commerce/legacy-ui/reports/faqs-report.md)
+      + [Perguntas frequentes sobre relatórios personalizados](/help/search-social-commerce/reports/faqs-report.md)
     + Notificações {#notifications}
       + [Sobre notificações](/help/search-social-commerce/legacy-ui/notifications/notification-about.md)
       + [Exibir suas notificações](/help/search-social-commerce/legacy-ui/notifications/notification-view.md)
@@ -612,11 +612,11 @@ ht-degree: 2%
     + [Sincronizar [!DNL Adobe] públicos-alvo](/help/search-social-commerce/legacy-ui/admin/sync-adobe-audiences.md)
     + Configurar fontes de dados {#data-sources}
       + [Sobre a sincronização de  [!DNL Google Analytics] métricas de conversão](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)
-      + [Pré-requisitos para configurar uma fonte de dados  [!DNL Google Analytics] &#x200B;](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-prerequisites.md)
+      + [Pré-requisitos para configurar uma fonte de dados  [!DNL Google Analytics] ](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-prerequisites.md)
       + [Configurar uma visualização  [!DNL Google Analytics]  como fonte de dados](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-configure.md)
-      + [Editar uma fonte de dados  [!DNL Google Analytics] &#x200B;](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-edit.md)
+      + [Editar uma fonte de dados  [!DNL Google Analytics] ](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-edit.md)
       + [Pausar sincronização de uma fonte de dados](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-pause.md)
-      + [Reautenticar uma fonte de dados  [!DNL Google Analytics] &#x200B;](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-reauthenticate.md)
+      + [Reautenticar uma fonte de dados  [!DNL Google Analytics] ](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-reauthenticate.md)
       + [Configurações da fonte de dados [!DNL Google Analytics]](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-settings.md)
       + [Apêndice - Métricas [!DNL Google Analytics]  disponíveis](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-ga-metrics.md)
     + Gerenciamento das métricas de conversão de um anunciante{#conversion-metrics}

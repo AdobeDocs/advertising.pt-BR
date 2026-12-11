@@ -9,7 +9,7 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 5a501efb0e92a35b02b021320588b877f02b5816
 workflow-type: tm+mt
 source-wordcount: '521'
 ht-degree: 0%
@@ -50,4 +50,4 @@ Você não pode configurar novas contas do [!DNL Naver] no Search, Social e Comm
 >* [Gerenciar contas de rede de publicidade para carregamentos de dados](/help/search-social-commerce/manage/accounts/data-upload-accounts/data-upload-account-manage.md)
 >* [Gerenciar [!DNL Naver] contas apenas para rastreamento](/help/search-social-commerce/manage/accounts/template-account-manage.md)
 >* [Implementar [!DNL Naver] contas somente de rastreamento](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md)
->* [Gerenciar contas do centro de comércio](/help/search-social-commerce/legacy-ui/campaign-management/accounts/merchant-account-manage.md)
+>* [Gerenciar contas do centro de comércio](/help/search-social-commerce/library/merchant-account-manage.md)

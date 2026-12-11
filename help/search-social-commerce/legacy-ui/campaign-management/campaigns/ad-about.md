@@ -16,7 +16,7 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '918'
 ht-degree: 0%
@@ -55,7 +55,7 @@ Você pode criar e gerenciar os tipos de anúncios suportados para grupos de an�
 
   Você pode controlar quais produtos serão exibidos com seus anúncios de compras do [!DNL Microsoft Advertising] configurando grupos de produtos separados para o grupo de anúncios, da exibição [!UICONTROL Campaigns] > [!UICONTROL Campaigns] > [!UICONTROL Product Groups].
 
-  Para obter mais informações sobre o fluxo de trabalho para anúncios de produtos/compras, consulte &quot;[Implementar [!DNL Microsoft Advertising] campanhas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md).&quot;  Para obter informações adicionais sobre anúncios de produtos, consulte a [documentação do Microsoft Advertising](https://help.ads.microsoft.com/#apex/3/en/51082).
+  Para obter mais informações sobre o fluxo de trabalho para anúncios de produtos/compras, consulte &quot;[Implementar [!DNL Microsoft Advertising] campanhas de compras](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md).&quot;  Para obter informações adicionais sobre anúncios de produtos, consulte a [documentação do Microsoft Advertising](https://help.ads.microsoft.com/#apex/3/en/51082).
 
 * Anúncios de pesquisa responsivos para [!DNL Google Ads] e [!DNL Microsoft Advertising] campanhas na rede de pesquisa. A rede de publicidade monta dinamicamente anúncios de pesquisa responsivos baseados em texto a partir de um conjunto de títulos e descrições de anúncios, favorecendo combinações com bom desempenho juntas. O anúncio inclui até três títulos, duas descrições e um URL personalizável do URL base e campos opcionais de caminho 1 e caminho 2. Opcionalmente, é possível fixar títulos e descrições de anúncios em posições específicas.
 

@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 45feac9171ac5cffc301e3a24ba487c1d73ed027
+source-git-commit: 5a501efb0e92a35b02b021320588b877f02b5816
 workflow-type: tm+mt
-source-wordcount: '1327'
+source-wordcount: '1307'
 ht-degree: 0%
 ---
 # Como a interface do usuário é organizada
@@ -119,7 +119,7 @@ A nova interface de usuário do apresenta um novo menu principal à esquerda, qu
 
   * **[!UICONTROL Extensions]** Liste e gerencie suas extensões de chamada, extensões de sitelink e associações entre suas extensões de anúncios e entidades de conta.
 
-  * **[!UICONTROL Products]** Abre exibições somente leitura de suas contas e produtos da central de comércio existentes. Para adicionar uma conta do centro de comércio, use a exibição herdada [!UICONTROL Campaigns] > [!UICONTROL Products]. Retorne à interface herdada clicando no botão [[!UICONTROL Switch to Old UI]](/help/search-social-commerce/getting-started/ui-switch.md).
+  * **[!UICONTROL Products]** Exibir dados do produto. Na guia [!UICONTROL Accounts], [crie e gerencie contas do centro de comércio](/help/search-social-commerce/library/merchant-account-manage.md).
 
 <!--
  What's happening to these?

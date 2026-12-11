@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '7151'
+source-wordcount: '7135'
 ht-degree: 1%
 ---
 # Apêndice - Dados de bulksheet necessários para contas do [!DNL Microsoft Advertising]
@@ -243,7 +243,7 @@ Para obter uma descrição de cada campo de dados, consulte &quot;[Todos os camp
 
 ### Campos de anúncio de produto (compras)
 
-Para obter mais informações sobre como criar anúncios de compras, consulte &quot;[Implementar [!DNL Microsoft Advertising] campanhas de compras](https://experienceleague.adobe.com/docs/advertising/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.html)&quot;.
+Para obter mais informações sobre como criar anúncios de compras, consulte &quot;[Implementar [!DNL Microsoft Advertising] campanhas de compras](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)&quot;.
 
 Para este tipo de anúncio, use a linha &quot;[!UICONTROL Creative (except RSA)]&quot; na caixa de diálogo [!UICONTROL Download Bulksheet].
 

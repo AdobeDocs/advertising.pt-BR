@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '416'
+source-wordcount: '430'
 ht-degree: 0%
 ---
 # Implementar [!DNL Google Ads] conversões aprimoradas para clientes potenciais
@@ -36,7 +36,7 @@ ht-degree: 0%
 
 No Search, Social e Commerce, você pode:
 
-* Veja suas conversões aprimoradas existentes para clientes potenciais.<!-- Where is this? -->
+* [Exibir suas conversões aprimoradas existentes de clientes potenciais](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md) em [!UICONTROL Goals] > [!UICONTROL Conversions] na guia [!UICONTROL Other Networks].
 
   O Search, Social e Commerce sincroniza suas conversões aprimoradas existentes para leads diariamente às 05:00 no fuso horário do anunciante.
 
@@ -52,19 +52,19 @@ Para usar esse recurso, conclua as etapas a seguir. As etapas para criar tags de
 
    1. Abra as configurações de conversão da conta.
 
-   1. Selecione a opção de conversões avançadas para clientes potenciais e aceite os termos de serviço.
+   1. A Select oferece a opção de conversões aprimoradas para clientes potenciais e aceita os termos de serviço.
 
-   1. Selecione se deseja usar uma marca [!DNL Google] ou [!DNL Google Tag Manager] para criar a marca de conversão.
+   1. Select se deve usar uma marca [!DNL Google] ou [!DNL Google Tag Manager] para criar a marca de conversão.
 
 1. Configure e implemente uma tag para rastrear a ação de conversão.
 
    Para obter instruções, consulte a ajuda do [!DNL Google Ads] para criar marcas para conversões aprimoradas de clientes potenciais [usando uma [!DNL Google] marca](https://support.google.com/google-ads/answer/11021502) ou [usando [!DNL Google Tag Manager]](https://support.google.com/google-ads/answer/11347292).
 
-1. Crie uma ação de conversão para a conversão aprimorada de clientes potenciais no [Search, Social e Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md) ou no [Google Ads](https://support.google.com/google-ads/answer/12216226).
+1. Crie uma ação de conversão para a conversão aprimorada de clientes potenciais no [Search, Social e Commerce](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md) ou no [Google Ads](https://support.google.com/google-ads/answer/12216226).
 
-   Se você criar a ação de conversão em Pesquisa, Social e Commerce, especifique o **Tipo de conversão** como *Importar conversão* ou *Importar.*
+   Se você criar a ação de conversão em Pesquisa, Social e Commerce, selecione **[!UICONTROL Create Conversion]** como **[!UICONTROL Setup Method]** e **[!UICONTROL Import conversion]** como **[!UICONTROL Type of conversions]**. Você pode criar ações de conversão para contas individuais do [!DNL Google Ads], não no nível de uma conta de gerente.
 
-1. Sempre que necessário, carregue dados primários, incluindo endereços de email com hash ou números de telefone, para atribuir à conversão de uma conta especificada. Você pode concluir esta etapa no [Search, Social e Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md) ou usando o [!DNL Google Data Manager].
+1. Sempre que necessário, carregue dados primários, incluindo endereços de email com hash ou números de telefone, para atribuir à conversão de uma conta especificada. Você pode concluir esta etapa no [Search, Social e Commerce](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md) ou usando o [!DNL Google Data Manager].
 
    * Em Pesquisa, Social e Commerce, você pode baixar um modelo no formato [!DNL Microsoft Excel], inserir seus dados de conversão e salvar o arquivo localmente e, em seguida, carregar o arquivo editado. O modelo inclui colunas para indicar se o usuário consentiu em fazer upload de dados para [!DNL Google] para fins de publicidade e personalização de anúncios.
 
@@ -74,5 +74,5 @@ Para usar esse recurso, conclua as etapas a seguir. As etapas para criar tags de
 
 >[!MORELIKETHIS]
 >
->* [Criar uma ação de conversão para uma [!DNL Google Ads] conversão aprimorada para clientes potenciais](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
->* [Carregar dados de conversão offline para conversões aprimoradas](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
+>* [Criar uma ação de conversão para uma [!DNL Google Ads] conversão aprimorada para clientes potenciais](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
+>* [Carregar dados de conversão offline para conversões aprimoradas](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)

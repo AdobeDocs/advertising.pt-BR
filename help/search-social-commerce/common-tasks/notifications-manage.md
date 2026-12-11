@@ -8,7 +8,7 @@ product_v2:
 feature_v2:
   - id: 4a019b9f-6dd0-5c07-a60f-b60f67fd80d0
     internal-label: Search Notifications
-source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
+source-git-commit: 7b46bf223330ae551a3e33a643137402a816ccc9
 workflow-type: tm+mt
 source-wordcount: '1760'
 ht-degree: 0%
@@ -53,17 +53,17 @@ Você pode exibir suas notificações, marcá-las como lidas ou não lidas e exc
 
 * [!UICONTROL Campaign Management]
 
-  * **[!UICONTROL Bulksheets]**: Notificações de que uma [operação de bulksheet](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md) foi concluída ou falhou.<!-- Update link once file for new UI available-->
+  * **[!UICONTROL Bulksheets]**: Notificações de que uma [operação de bulksheet](/help/search-social-commerce/set-up/bulksheets/about.md) foi concluída ou falhou.<!-- Update link once file for new UI available-->
 
   * **[!UICONTROL Manager Account Missing]**: as notificações de que a Pesquisa, o Social e o Commerce não têm as credenciais de uma [conta de gerente de rede de publicidade](/help/search-social-commerce/set-up/manager-account-manage.md), que são necessárias para a configuração correta de funções críticas.<!-- Moving to Campaign Management > Setup Errors at some point -->
 
-  * **[!UICONTROL UI Actions]**: Notificações de que seus trabalhos executados em segundo plano foram concluídos ou falharam. Os tipos de trabalho incluem [trabalhos de bulksheet](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)<!-- Update link once file for new UI available-->, trabalhos de edição em massa na tabela de dados ou usando a barra de ferramentas, trabalhos de atribuição de entidade ou outras ações na interface do usuário (como sincronizar com redes de anúncios, colar linhas ou renomear entidades). As atribuições de entidade incluem atribuir ou desatribuir um [valor de classificação de etiqueta](/help/search-social-commerce/set-up/label-classifications-manage.md) a qualquer entidade, atribuir uma campanha a um portfólio e [atribuir ou desatribuir uma restrição de oferta a uma entidade](/help/search-social-commerce/goals/constraints-manage.md).
+  * **[!UICONTROL UI Actions]**: Notificações de que seus trabalhos executados em segundo plano foram concluídos ou falharam. Os tipos de trabalho incluem [trabalhos de bulksheet](/help/search-social-commerce/set-up/bulksheets/about.md)<!-- Update link once file for new UI available-->, trabalhos de edição em massa na tabela de dados ou usando a barra de ferramentas, trabalhos de atribuição de entidade ou outras ações na interface do usuário (como sincronizar com redes de anúncios, colar linhas ou renomear entidades). As atribuições de entidade incluem atribuir ou desatribuir um [valor de classificação de etiqueta](/help/search-social-commerce/set-up/label-classifications-manage.md) a qualquer entidade, atribuir uma campanha a um portfólio e [atribuir ou desatribuir uma restrição de oferta a uma entidade](/help/search-social-commerce/goals/constraints-manage.md).
 
   * [!UICONTROL Data Upload]
 
     * **[!UICONTROL Direct File Upload]**: Notificações de que um arquivo de dados da conta foi carregado, ou de falha no carregamento de dados da conta, via [carregamento manual de dados da conta](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md). <!-- Verify description-->
 
-    * **[!UICONTROL File Upload to Cloud Storage]**: Notificações de que um arquivo de dados da conta foi carregado, ou de falha no carregamento de dados da conta, via [carregamento de dados da conta para um  [!DNL Amazon] [!DNL S3] bucket](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md). <!-- Verify description-->
+    * **[!UICONTROL File Upload to Cloud Storage]**: Notificações de que um arquivo de dados da conta foi carregado, ou de falha no carregamento de dados da conta, via [carregamento de dados da conta para um  [!DNL Amazon] [!DNL S3] bucket](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md#data-upload-s3). <!-- Verify description-->
 
   * [!UICONTROL Network Errors]
 
@@ -71,11 +71,11 @@ Você pode exibir suas notificações, marcá-las como lidas ou não lidas e exc
 
     * **[!UICONTROL Account Missing]**: as credenciais de uma [conta de rede de anúncios](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md) estão ausentes nas notificações de que Search, Social e Commerce.
 
-    * **[!UICONTROL Manager Account Auth Error]**: Notificações de que a Pesquisa, o Social e o Commerce não puderam ser sincronizados com uma [conta de gerente de rede de publicidade](/help/search-social-commerce/legacy-ui/admin/manager-accounts.md) devido a credenciais inválidas ou um token de autorização inválido ou expirado.<!-- Update link once file for new UI available-->
+    * **[!UICONTROL Manager Account Auth Error]**: Notificações de que a Pesquisa, o Social e o Commerce não puderam ser sincronizados com uma [conta de gerente de rede de publicidade](/help/search-social-commerce/set-up/manager-account-manage.md) devido a credenciais inválidas ou um token de autorização inválido ou expirado.<!-- Update link once file for new UI available-->
 
 * [!UICONTROL Insights & Reports]
 
-  * **[!UICONTROL Advertising Insights]**: Notificações de que [an [!DNL Advertising Insight]](/help/search-social-commerce/legacy-ui/advertising-insights/insight-about.md) foi concluído ou falhou.
+  * **[!UICONTROL Advertising Insights]**: Notificações de que [an [!DNL Advertising Insight]](/help/search-social-commerce/reports/insights.md) foi concluído ou falhou.
 
   * **[!UICONTROL Custom Alerts]**: Notificações de que [instâncias de alerta](/help/search-social-commerce/common-tasks/alerts-manage.md) foram acionadas para um modelo de alerta.
 
@@ -113,7 +113,7 @@ In Campaign Management:
 
     * **[!UICONTROL Adobe Analytics Tracking Setup Error]**: Notifications that an account-level landing page suffix is incorrect due to missing or incorrect [AMO ID (`s_kwcid` parameter)](/help/integrations/analytics/ids.md).
   
-    * **[!UICONTROL Manager Account Missing]**: Notifications that Search, Social, & Commerce is missing the credentials for an [ad network manager account](/help/search-social-commerce/legacy-ui/admin/manager-accounts.md), which are required for the correct setup of critical functions.
+    * **[!UICONTROL Manager Account Missing]**: Notifications that Search, Social, & Commerce is missing the credentials for an [ad network manager account](/help/search-social-commerce/set-up/manager-account-manage.md), which are required for the correct setup of critical functions.
 
 -->
 

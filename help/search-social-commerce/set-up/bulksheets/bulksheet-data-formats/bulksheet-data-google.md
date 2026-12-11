@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Optimization
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '8454'
+source-wordcount: '8421'
 ht-degree: 0%
 ---
 # Apêndice - Dados de bulksheet necessários para contas do [!DNL Google Ads]
@@ -51,7 +51,7 @@ Para os campos de dados relevantes para entidades de conta, consulte &quot;[Camp
 | [!UICONTROL Campaign Name] | O nome exclusivo que identifica uma campanha para uma conta. |
 | [!UICONTROL Campaign Budget] | Um limite de gastos diário para a campanha, com ou sem símbolos e pontuação monetários. Este valor substitui mas não pode exceder o orçamento da conta. |
 | [!UICONTROL Delivery Method] | <p>A rapidez com que os anúncios da campanha são mostrados todos os dias:</p><ul><li><p><i>[!UICONTROL Standard (Distributed)]</i> (o padrão para novas campanhas): para espalhar suas impressões de anúncios ao longo do dia.</p></li><li><p><i>[!UICONTROL Accelerated]:</i> (obsoleto em outubro de 2019) Para exibir seus anúncios com a maior frequência possível até que seu orçamento seja atingido. Como resultado, seus anúncios podem não aparecer no final do dia.</p></li></ul> |
-| [!UICONTROL Channel Type] | <p>Os canais nos quais colocar anúncios. Especifique uma ou mais opções:</p><ul><li><p><i>[!UICONTROL Search]</i> (o padrão para novas campanhas): Para colocar anúncios na rede de pesquisa [!DNL Google Ads] (incluindo sites de pesquisa e pesquisa de parceiros [!DNL Google Ads]) e, opcionalmente, também na rede de exibição [!DNL Google Ads]. <b>Observação:</b> campanhas direcionadas à rede de pesquisa e à rede de exibição não podem ser adicionadas a um portfólio para otimização de lances.</p></li><li><p><i>[!UICONTROL Display]</i>: Para colocar anúncios somente na rede de exibição [!DNL Google Ads].</p></li><li><p><i>[!UICONTROL Shopping]</i>: Para colocar anúncios de compras na rede de compras [!DNL Google Ads] (em países selecionados) e na rede de pesquisa [!DNL Google Ads] (incluindo sites de pesquisa e pesquisa de parceiros [!DNL Google Ads]). Para criar anúncios de compras, você deve ter produtos em uma conta do [!DNL Google Merchant Center] e [permitir que o Search, Social e Commerce baixe dados da conta](/help/search-social-commerce/legacy-ui/campaign-management/accounts/merchant-account-manage.md). Consulte &quot;[Implementar [!DNL Google Ads] campanhas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)&quot; para obter mais informações sobre o processo de criação de anúncios de compras.</p></li></ul> |
+| [!UICONTROL Channel Type] | <p>Os canais nos quais colocar anúncios. Especifique uma ou mais opções:</p><ul><li><p><i>[!UICONTROL Search]</i> (o padrão para novas campanhas): Para colocar anúncios na rede de pesquisa [!DNL Google Ads] (incluindo sites de pesquisa e pesquisa de parceiros [!DNL Google Ads]) e, opcionalmente, também na rede de exibição [!DNL Google Ads]. <b>Observação:</b> campanhas direcionadas à rede de pesquisa e à rede de exibição não podem ser adicionadas a um portfólio para otimização de lances.</p></li><li><p><i>[!UICONTROL Display]</i>: Para colocar anúncios somente na rede de exibição [!DNL Google Ads].</p></li><li><p><i>[!UICONTROL Shopping]</i>: Para colocar anúncios de compras na rede de compras [!DNL Google Ads] (em países selecionados) e na rede de pesquisa [!DNL Google Ads] (incluindo sites de pesquisa e pesquisa de parceiros [!DNL Google Ads]). Para criar anúncios de compras, você deve ter produtos em uma conta do [!DNL Google Merchant Center] e [permitir que o Search, Social e Commerce baixe dados da conta](/help/search-social-commerce/library/merchant-account-manage.md). Consulte &quot;[Implementar [!DNL Google Ads] campanhas de compras](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)&quot; para obter mais informações sobre o processo de criação de anúncios de compras.</p></li></ul> |
 | [!UICONTROL Networks] | <p>Onde colocar os anúncios. Especifique uma ou mais opções:</p><ul><li><p><i>[!UICONTROL Google Search]</i>: listagens de pesquisa patrocinadas somente na Google Search Network.</p></li><li><p><i>[!UICONTROL Search Partners]</i>: listagens de pesquisa patrocinadas nos parceiros de pesquisa da Google.</p></li><li><p><i>[!UICONTROL Content]</i>: Para fazer ofertas para exibir listagens de rede.</p></li><li><p><i>[!UICONTROL All]</i> (o padrão para novas campanhas): Segmenta a Pesquisa da Google, os Parceiros de Pesquisa e o Conteúdo.</p></li></ul> |
 | [!UICONTROL DSA Domain Name] | <p>(Somente Rede de Pesquisa; aplicável somente a anúncios de pesquisa dinâmica expandidos) O domínio raiz (como example.com) ou subdomínio (como shoes.example.com) do site cujo conteúdo a rede de publicidade usa para direcionar seus anúncios de pesquisa dinâmica.<br><br><b>Observações:</b></p><ul><li><p>A Pesquisa dinâmica expandida anuncia o conteúdo do site de destino em vez de palavras-chave.</p></li><li><p>Seu domínio deve ser indexado pelo índice de pesquisa orgânica da rede de publicidade para ser direcionado.</p></li><li><p>Se você não especificar um domínio, deverá criar destinos de pesquisa dinâmica, que direcionem todas as páginas do seu site ou um subconjunto delas, para cada grupo de anúncios.</p></li></ul> |
 | [!UICONTROL DSA Domain Language] | (Somente rede de pesquisa; aplicável somente a anúncios de pesquisa dinâmica expandidos) O idioma para o domínio do site especificado. <b>Observação:</b> se o domínio contiver páginas em vários idiomas e você quiser direcionar todas elas, crie uma campanha separada para cada idioma. |
@@ -290,7 +290,7 @@ Para obter uma descrição de cada campo de dados, consulte &quot;[Todos os camp
 
 ### Anúncio de pesquisa dinâmica expandido
 
-Este tipo de anúncio agora é chamado de &quot;anúncio de pesquisa dinâmica&quot; em [!DNL Google Ads]. Para obter mais informações sobre como criar anúncios de pesquisa dinâmica, consulte &quot;[Implementar [!DNL Google Ads] anúncios de pesquisa dinâmica](https://experienceleague.adobe.com/docs/advertising/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.html)&quot;.
+Este tipo de anúncio agora é chamado de &quot;anúncio de pesquisa dinâmica&quot; em [!DNL Google Ads]. Para obter mais informações sobre como criar anúncios de pesquisa dinâmica, consulte &quot;[Implementar [!DNL Google Ads] anúncios de pesquisa dinâmica](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md)&quot;.
 
 Para este tipo de anúncio, use a linha &quot;[!UICONTROL Creative (except RSA)]&quot; na caixa de diálogo [!UICONTROL Download Bulksheet].
 
@@ -315,7 +315,7 @@ Para obter uma descrição de cada campo de dados, consulte &quot;[Todos os camp
 
 ### Lista de produtos/campos de anúncios de compras
 
-Para obter mais informações sobre como criar anúncios de compras, consulte &quot;[Implementar [!DNL Google Ads] campanhas de compras](https://experienceleague.adobe.com/docs/advertising/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.html)&quot;.
+Para obter mais informações sobre como criar anúncios de compras, consulte &quot;[Implementar [!DNL Google Ads] campanhas de compras](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)&quot;.
 
 Para este tipo de anúncio, use a linha &quot;[!UICONTROL Creative (except RSA)]&quot; na caixa de diálogo [!UICONTROL Download Bulksheet].
 

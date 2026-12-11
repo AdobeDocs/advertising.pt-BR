@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '2386'
 ht-degree: 2%
@@ -38,7 +38,7 @@ Os grupos de produtos são configurados no nível do grupo de anúncios para det
 
 Quando o mesmo produto é incluído em mais de uma campanha, a rede de publicidade usa primeiro a prioridade de campanha para determinar qual campanha (e ofertas associadas) está qualificada para o leilão de anúncios. Quando todas as campanhas têm a mesma prioridade, a campanha com a maior oferta é qualificada.
 
-Para obter mais informações sobre [!DNL Google] campanhas de compras e anúncios, consulte &quot;[Implementar [!DNL Google Ads] campanhas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)&quot; e a [documentação do Google Ads](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1). Para obter mais informações sobre [!DNL Microsoft] campanhas de compras, consulte &quot;[Implementar [!DNL Microsoft Advertising] campanhas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)&quot; e a [[!DNL Microsoft Advertising] documentação](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500).
+Para obter mais informações sobre [!DNL Google] campanhas de compras e anúncios, consulte &quot;[Implementar [!DNL Google Ads] campanhas de compras](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)&quot; e a [documentação do Google Ads](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1). Para obter mais informações sobre [!DNL Microsoft] campanhas de compras, consulte &quot;[Implementar [!DNL Microsoft Advertising] campanhas de compras](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)&quot; e a [[!DNL Microsoft Advertising] documentação](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500).
 
 >[!NOTE]
 >
@@ -105,13 +105,13 @@ Antes de criar grupos de produtos com atributos específicos, primeiro você dev
 
 >[!TIP]
 >
->Para criar muitos componentes da conta de uma só vez, use [bulksheets de campanha](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md).
+>Para criar muitos componentes da conta de uma só vez, use [bulksheets de campanha](/help/search-social-commerce/set-up/bulksheets/about.md).
 
 1. No menu principal, clique em **[!UICONTROL Manage]>[!UICONTROL Product Groups]**.
 
 1. Na barra de ferramentas acima da tabela de dados, clique em **[!UICONTROL Create Product Group]**.
 
-1. Selecione a rede de publicidade, a conta, a campanha e o grupo de publicidade e clique em **[!UICONTROL Continue]**.
+1. Select a rede de publicidade, a conta, a campanha e o grupo de publicidade e clique em **[!UICONTROL Continue]**.
 
 1. Especifique as [configurações do grupo de produtos do Google Ads](#google-ads-product-group-settings) ou as [configurações do grupo de produtos do Microsoft Advertising](#microsoft-advertising-product-group-settings).
 
@@ -193,7 +193,7 @@ Você pode excluir qualquer grupo de produtos, exceto um grupo &quot;Tudo mais&q
 
 1. Na barra de ferramentas de ações em massa, clique em **+[!UICONTROL Assign]** > **[!UICONTROL Constraint]**.
 
-1. Selecione a restrição.
+1. Select a restrição.
 
 1. Clique em **[!UICONTROL Assign Now]**.
 
@@ -215,9 +215,9 @@ Você pode excluir qualquer grupo de produtos, exceto um grupo &quot;Tudo mais&q
 
 1. No menu principal, clique em **[!UICONTROL Manage]>[!UICONTROL Product Groups]**.
 
-1. Marque a caixa de seleção ao lado de cada grupo de produtos ao qual você atribuirá um valor de rótulo.
+1. Marque a caixa de seleção ao lado de cada grupo de produtos para o qual você atribuirá um valor de rótulo.
 
-   Para obter dicas sobre como selecionar várias linhas, consulte &quot;[Selecionar várias linhas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Para obter dicas sobre como selecionar várias linhas, consulte &quot;[Várias linhas do Select](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Na barra de ferramentas de ações em massa, clique em **+[!UICONTROL Assign]** > **[!UICONTROL Label Classification]**.
 
@@ -249,7 +249,7 @@ Remover um valor de classificação remove a associação com o componente de co
 
 1. Marque a caixa de seleção ao lado de cada grupo de produtos do qual você removerá um valor de rótulo.
 
-   Para obter dicas sobre como selecionar várias linhas, consulte &quot;[Selecionar várias linhas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Para obter dicas sobre como selecionar várias linhas, consulte &quot;[Várias linhas do Select](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Na barra de ferramentas de ações em massa, clique em **[!UICONTROL Unassign]** > **[!UICONTROL Label Classification]**.
 
@@ -351,6 +351,6 @@ Este modelo substitui modelos em níveis superiores e é usado apenas para unida
 
 >[!MORELIKETHIS]
 >
->* [Implementar [!DNL Google Ads] campanhas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
->* [Implementar [!DNL Microsoft Advertising] campanhas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+>* [Implementar [!DNL Google Ads] campanhas de compras](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+>* [Implementar [!DNL Microsoft Advertising] campanhas de compras](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 >* [O [!UICONTROL Product Group Report]](/help/search-social-commerce/reports/management/basic-advanced/product-group-report.md)

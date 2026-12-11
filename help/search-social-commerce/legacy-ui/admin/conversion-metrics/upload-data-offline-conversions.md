@@ -19,7 +19,7 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '794'
 ht-degree: 0%
@@ -34,7 +34,7 @@ Você pode carregar dados de conversão offline primários, incluindo endereços
 
 1. No menu principal, clique em **[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Admin] >[!UICONTROL Conversions]** e depois clique na guia **[!UICONTROL Upload]**.
 
-1. Selecione a rede de publicidade e depois a conta.
+1. Select, a rede de publicidade e depois a conta.
 
 1. (Opcional) Para baixar um modelo com todos os [campos de dados obrigatórios](#enhanced-conversions-leads-data) no formato [!DNL Microsoft Excel], clique em **[!UICONTROL View Template]** e baixe o arquivo de acordo com o procedimento normal do navegador.
 
@@ -78,7 +78,7 @@ Para obter mais instruções sobre formatação e hash dos dados, consulte a doc
 
 >[!MORELIKETHIS]
 >
->* [Implementar [!DNL Google Ads] conversões aprimoradas para clientes potenciais](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
->* [Implementar [!DNL Microsoft Advertising] conversões offline aprimoradas](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
+>* [Implementar [!DNL Google Ads] conversões aprimoradas para clientes potenciais](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+>* [Implementar [!DNL Microsoft Advertising] conversões offline aprimoradas](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
 >* [Criar uma ação de conversão para uma [!DNL Google Ads] conversão aprimorada para clientes potenciais](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
 >* [Carregar métricas de conversão rastreadas por Pesquisa, Social e Commerce para [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/tools/conversion-metrics-upload-to-google.md)

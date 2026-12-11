@@ -21,9 +21,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '277'
+source-wordcount: '281'
 ht-degree: 0%
 ---
 # Implementar [!DNL Microsoft Advertising] conversões aprimoradas para conversões offline
@@ -34,7 +34,7 @@ ht-degree: 0%
 
 No Search, Social e Commerce, você pode:
 
-* Visualize suas conversões aprimoradas existentes para conversões offline.
+* [Exiba suas conversões aprimoradas existentes para conversões offline](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md) em [!UICONTROL Goals] > [!UICONTROL Conversions] na guia [!UICONTROL Other Networks].
 
   O Search, Social e Commerce sincroniza suas conversões aprimoradas existentes diariamente às 05:00 no fuso horário do anunciante.
 
@@ -48,7 +48,7 @@ Para usar esse recurso, conclua as etapas a seguir.
 
 1. [Configure uma meta de conversão aprimorada [!DNL Microsoft Advertising]](https://help.ads.microsoft.com/#apex/ads/en/60178).
 
-1. Sempre que necessário, carregue dados primários, incluindo endereços de email com hash ou números de telefone, para atribuir à conversão de uma conta especificada. Você pode concluir esta etapa no [Search, Social e Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md) ou no [!DNL Microsoft Advertising].
+1. Sempre que necessário, carregue dados primários, incluindo endereços de email com hash ou números de telefone, para atribuir à conversão de uma conta especificada. Você pode concluir esta etapa no [Search, Social e Commerce](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md) ou no [!DNL Microsoft Advertising].
 
    * Em Pesquisa, Social e Commerce, você pode baixar um modelo no formato [!DNL Microsoft Excel], inserir seus dados de conversão e salvar o arquivo localmente e, em seguida, carregar o arquivo editado.
 
@@ -58,4 +58,4 @@ Para usar esse recurso, conclua as etapas a seguir.
 
 >[!MORELIKETHIS]
 >
->* [Carregar dados de conversão offline para conversões aprimoradas](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
+>* [Carregar dados de conversão offline para conversões aprimoradas](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)

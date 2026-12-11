@@ -20,16 +20,16 @@ topic_v2:
     internal-label: Optimization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
-source-wordcount: '894'
+source-wordcount: '904'
 ht-degree: 0%
 ---
 # Opções de rastreamento de conversão para o Search, Social e Commerce
 
 Search, Social e Commerce podem usar dados de conversão que são rastreados das seguintes maneiras:
 
-* **Conversões rastreadas pela Adobe Advertising:** o anunciante insere uma marca de rastreamento de conversão do Adobe Advertising em cada página de conversão. A tag envia os dados de conversão para um servidor de rastreamento. Você pode usar o pixel de terceiros herdado ou o pixel de terceiros mais recente. Consulte &quot;[Comparação de cada método de rastreamento de conversão](#conversion-tracking-comparison).&quot;
+* **Conversões rastreadas pela Adobe Advertising:** o anunciante insere uma marca de rastreamento de conversão do Adobe Advertising em cada página de conversão. A tag envia os dados de conversão para um servidor de rastreamento. Você pode usar o pixel de terceiros herdado ou o pixel de terceiros mais recente. Consulte &quot;[Comparação de cada método de rastreamento de conversão](#conversion-tracking-comparison)&quot; e &quot;[Gerar e implementar uma marca de rastreamento de conversão do Adobe Advertising](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md).&quot;
 
 * **Conversões de Adobe Analytics:** o anunciante usa o rastreamento de Adobe Analytics para todas as conversões. Essa opção requer uma integração Adobe Advertising-Adobe Analytics. Consulte &quot;[rastreamento de conversão do Adobe Analytics](conversion-tracking-analytics.md)&quot; para obter mais informações.
 

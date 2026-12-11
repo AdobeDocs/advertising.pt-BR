@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
 workflow-type: tm+mt
-source-wordcount: '3975'
+source-wordcount: '3961'
 ht-degree: 0%
 ---
 # Perguntas frequentes Sobre relatórios personalizados
@@ -73,7 +73,7 @@ Quando a linha inclui dados para campanhas de pesquisa habilitadas para conteúd
 +++
 
 +++Devido a mudanças sazonais ou de mercado, meus relatórios mostram dados atípicos. Isso afeta os lances depois que as condições são alteradas?
-O recurso de otimização cria seus modelos de receita para cada unidade de oferta diariamente para garantir que ele identifique e responda imediatamente às tendências, e os modelos incorporam dados históricos de longo prazo para ajudar a prever o desempenho sazonal. A configuração de meia-vida do modelo de receita do portfólio <!-- add link to glossary? --> também determina o peso dos dados de receita recentes. A prática recomendada é reduzir a meia-vida durante um período de desempenho atípico, mas aumentá-la depois que o modelo de receita for ajustado. Em caso de dúvidas sobre a necessidade de ajustar a meia-vida, entre em contato com a equipe de conta da Adobe.
+O recurso de otimização cria seus modelos de receita para cada unidade de oferta diariamente para garantir que ele identifique e responda imediatamente às tendências, e os modelos incorporam dados históricos de longo prazo para ajudar a prever o desempenho sazonal. A configuração de meia-vida[&#128279;](/help/search-social-commerce/glossary.md#q-r) do modelo de receita do portfólio também determina a intensidade com que os dados de receita recentes são ponderados. A prática recomendada é reduzir a meia-vida durante um período de desempenho atípico, mas aumentá-la depois que o modelo de receita for ajustado. Em caso de dúvidas sobre a necessidade de ajustar a meia-vida, entre em contato com a equipe de conta da Adobe.
 
 Se você não quiser que os dados do período afetem lances futuros, poderá optar por excluir essas datas do modelo. Entre em contato com a equipe de conta da Adobe para excluir as datas.
 +++
@@ -140,7 +140,7 @@ Você pode ver valores decimais nos seguintes casos:
 Veja a seguir os motivos comuns para a falta de dados de cliques.
 
 | Causa | Detecção/análise | Resolução |
-|---|---|---|
+| --- | --- | --- |
 | O processo que recupera os dados de cliques da conta de anúncio falhou. | Não há uma maneira sistemática de detectar esse problema, mas você pode notar que uma campanha não mostra informações de custo ou clique, mesmo que a conta publicitária tenha gasto dinheiro. | Contate a equipe de conta da Adobe.<br><br>Se os dados estiverem ausentes por mais de 24 horas, exclua essas datas das previsões de custo até que os dados sejam recuperados. A equipe de conta da Adobe pode excluir as datas. |
 | Um problema de faturamento entre o anunciante e a rede de anúncios impede que a conta de anúncios seja gasta. | Não há uma maneira sistemática de detectar esse problema, mas você pode notar que uma campanha não mostra informações de custos ou cliques. | Se você souber que uma conta publicitária não pôde gastar devido a um problema de faturamento, exclua essas datas das previsões de custo. A equipe de conta da Adobe pode excluir as datas. |
 
@@ -188,7 +188,7 @@ O relatório pode não incluir métricas de conversão para as quais ocorreram c
 
 *Possível solução ou solução alternativa:*
 
-1. Verifique se as colunas corretas estão incluídas nos relatórios ou nas visualizações de dados. Se as colunas corretas não estiverem disponíveis para adição, você ou sua equipe de conta da Adobe devem [disponibilizar as métricas de conversão para os relatórios](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md).
+1. Verifique se as colunas corretas estão incluídas nos relatórios ou nas visualizações de dados. Se as colunas corretas não estiverem disponíveis para adição, você ou sua equipe de conta da Adobe devem [disponibilizar as métricas de conversão para os relatórios](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md).
 
 1. Verifique se as tags de rastreamento de conversão corretas estão implementadas em todas as páginas da Web aplicáveis. Se necessário, peça à sua equipe de conta da Adobe para criar uma transação de teste para cada tag de rastreamento de conversão aplicável e capturar os detalhes da transação, como `transactionid` e detalhes do cookie (como `trackingid`, `clickid` e assim por diante).
 
@@ -216,7 +216,7 @@ O relatório pode não incluir métricas de conversão para as quais ocorreram c
 
 *Possível solução ou solução alternativa:*
 
-1. Verifique se as colunas corretas estão incluídas nos relatórios ou nas visualizações de dados. Se as colunas corretas não estiverem disponíveis para adição, você ou sua equipe de conta da Adobe devem [disponibilizar as métricas de conversão para os relatórios](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md).
+1. Verifique se as colunas corretas estão incluídas nos relatórios ou nas visualizações de dados. Se as colunas corretas não estiverem disponíveis para adição, você ou sua equipe de conta da Adobe devem [disponibilizar as métricas de conversão para os relatórios](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md).
 
 1. Execute o [!UICONTROL Portfolio Report]. Se estiver vazio, execute o [!UICONTROL Campaign Report] e o [!UICONTROL Search Engine Report] para ver se a receita aparece nesses relatórios. Se isso acontecer, as campanhas não poderão ser atribuídas ao portfólio apropriado.
 
@@ -313,7 +313,7 @@ Veja as possíveis causas e soluções para implementações de pixel acima.
 +++
 
 +++Os dados de receita são diferentes dos dados no Adobe Analytics
-Consulte [https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html?lang=pt-BR](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html?lang=pt-BR).<!-- change link URL to relative link -->
+Consulte &quot;[Variações de dados esperadas entre [!DNL Analytics] e Adobe Advertising](/help/integrations/analytics/data-variances.md).&quot;
 +++
 
 ## Relatórios específicos
@@ -347,17 +347,17 @@ Ao gerar ambos os relatórios por portfólio, os dados serão diferentes se voc�
 +++A saída do relatório inclui uma combinação de intervalos de datas.
 Você poderá ver intervalos de datas diferentes se o feed agregar dados usando qualquer nível de agregação de dados diferente de &quot;[!UICONTROL Daily]&quot;.
 
-Para resolver o problema, atualize o feed da planilha para incluir dados agregados diariamente. Esta tarefa inclui a atualização do modelo de relatório, a geração de um relatório usando o modelo, a criação de um modelo [!DNL Microsoft Excel] personalizado usando o relatório e a atualização das configurações do feed para incluir o novo modelo do Excel. Para obter mais informações, consulte &quot;[Editar configurações do feed de relatório da planilha](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)&quot;.
+Para resolver o problema, atualize o feed da planilha para incluir dados agregados diariamente. Esta tarefa inclui a atualização do modelo de relatório, a geração de um relatório usando o modelo, a criação de um modelo [!DNL Microsoft Excel] personalizado usando o relatório e a atualização das configurações do feed para incluir o novo modelo do Excel. Para obter mais informações, consulte &quot;[Gerenciar feeds de relatório de planilha](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)&quot;.
 +++
 
 +++Um feed de planilha resulta em um Erro interno.
 Este erro poderá ocorrer se você alterar as colunas no modelo de relatório, mas não atualizar o modelo [!DNL Microsoft Excel] adequadamente.
 
-Para resolver o problema, atualize o feed da planilha para incluir as novas colunas. Esta tarefa inclui a atualização do modelo de relatório, a geração de um relatório usando o modelo, a criação de um modelo [!DNL Excel] personalizado usando o relatório e a atualização das configurações do feed para incluir o novo modelo do Excel. Para obter mais informações, consulte &quot;[Editar configurações do feed de relatório da planilha](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)&quot;.
+Para resolver o problema, atualize o feed da planilha para incluir as novas colunas. Esta tarefa inclui a atualização do modelo de relatório, a geração de um relatório usando o modelo, a criação de um modelo [!DNL Excel] personalizado usando o relatório e a atualização das configurações do feed para incluir o novo modelo do Excel. Para obter mais informações, consulte &quot;[Gerenciar feeds de relatório de planilha](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)&quot;.
 +++
 
 +++Quando tento abrir um feed de planilha no [!DNL Excel], o [!DNL Excel] relata um erro de &quot;conteúdo ilegível&quot; e os dados são removidos do conteúdo recuperado.
 Quando o modelo [!DNL Microsoft Excel] não classifica os dados por data de início em ordem crescente, o feed da planilha pode incluir linhas em branco. Especificamente, [!DNL Excel] relata o erro &quot;O Excel encontrou conteúdo ilegível no &#39;&lt;*nome do relatório*>.xlsx.&#39; Deseja recuperar o conteúdo da pasta de trabalho? Se você confiar na origem desta pasta de trabalho, clique em sim.&quot; Se você clicar em &quot;Sim&quot;, receberá a seguinte mensagem: &quot;Registros removidos: informações da célula da parte /xl/worksheets/sheet1.xml&quot;, e o feed da planilha terá linhas em branco.
 
-Para resolver o problema, edite o modelo [!DNL Excel] associado ao feed para classificar os dados por [!DNL Start date in Ascending (Oldest to Newest) order] e, em seguida, carregue o modelo atualizado por meio das configurações do feed de planilhas. Para obter mais informações, consulte &quot;[Editar feeds de relatório de planilha](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)&quot;.
+Para resolver o problema, edite o modelo [!DNL Excel] associado ao feed para classificar os dados por [!DNL Start date in Ascending (Oldest to Newest) order] e, em seguida, carregue o modelo atualizado por meio das configurações do feed de planilhas. Para obter mais informações, consulte &quot;[Gerenciar feeds de relatório de planilha](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)&quot;.
 +++

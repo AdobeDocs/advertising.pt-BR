@@ -4,9 +4,9 @@ user-guide-title: Manual da Advertising DSP
 user-guide-description: Saiba mais sobre as principais funcionalidades, tarefas, configurações e outros recursos necessários para gerenciar, otimizar e relatar suas estratégias de anúncio de exibição usando a Advertising DSP.
 breadcrumb-title: Manual de DSP
 index: true
-source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '1137'
+source-wordcount: '1145'
 ht-degree: 3%
 ---
 
@@ -216,6 +216,7 @@ ht-degree: 3%
   + [Configurações do relatório personalizado](/help/dsp/reports/report-settings.md)
   + [Colunas de relatório disponíveis](/help/dsp/reports/report-columns.md)
   + [Perguntas frequentes sobre relatórios personalizados](/help/dsp/reports/faq-reports.md)
+  + [Usar dados de relatório personalizados no Google Data Studio](/help/dsp/reports/report-google-data-studio.md)
   + Destinos do relatório {#report-destinations}
     + [Sobre destinos de relatórios](/help/dsp/reports/report-destinations/report-destination-about.md)
     + [Criar um destino de relatório](/help/dsp/reports/report-destinations/report-destination-create.md)

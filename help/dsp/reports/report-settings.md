@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: b792aa75283898f7cc82d69d43559af628b99883
 workflow-type: tm+mt
-source-wordcount: '1536'
+source-wordcount: '1709'
 ht-degree: 0%
 ---
 # Configurações do relatório personalizado
@@ -89,7 +89,7 @@ Esta seção determina as datas em que o relatório é executado. Para configura
 
 Para aplicar um ou mais filtros, faça o seguinte:
 
-* Selecione uma dimensão, o operador (*é igual a* ou *não é igual a*) e o valor aplicável. Por exemplo, para retornar dados apenas para anúncios precedentes, especifique &quot;[!UICONTROL Ad Type equals Preroll]&quot;.
+* Para Select uma dimensão, selecione o operador (*é igual a* ou *não é igual a*) e selecione o valor aplicável. Por exemplo, para retornar dados apenas para anúncios precedentes, especifique &quot;[!UICONTROL Ad Type equals Preroll]&quot;.
 * (Opcional) Adicione outros critérios ao filtro.
 * (Opcional) Adicione filtros adicionais, cada um com um ou mais critérios.
 
@@ -97,9 +97,9 @@ Para aplicar um ou mais filtros, faça o seguinte:
 
 **[!UICONTROL Include data from Adobe Advertising SSC]:** ([!UICONTROL Path to Conversion], [!UICONTROL Path Length] e [!UICONTROL Time to Conversion] relatórios somente) Inclui dados para cliques em anúncios de pesquisa de campanhas Advertising Search, Social e Commerce especificadas. Ao selecionar essa opção:
 
-1. Selecione a conta de Pesquisa, Social e Commerce usando o filtro **Filtrar por[!UICONTROL SSC Account]**.
+1. Select a conta do Search, Social e Commerce usando o filtro **Filtrar por[!UICONTROL SSC Account]**.
 
-1. Selecione as campanhas usando o filtro **Filtrar por[!UICONTROL SSC Campaign]**.
+1. Select as campanhas usando o filtro **Filtrar por[!UICONTROL SSC Campaign]**.
 
    Para selecionar várias campanhas, clique em **[!UICONTROL Add Criteria]** para a segunda campanha e as campanhas subsequentes.
 
@@ -188,7 +188,7 @@ Consulte também &quot;[Como as regras de atribuição são calculadas para o Ad
 
 ## seção [!UICONTROL Add Report Destinations]
 
-**[!UICONTROL Destination Type]:** Onde entregar os relatórios concluídos e as notificações de erro. Não é possível alterar o tipo de destino depois de salvar o relatório.
+**[!UICONTROL Destination Type]:** Onde entregar os dados de relatório concluídos. Os destinos de email também podem receber notificações de erro. Não é possível alterar o tipo de destino depois de salvar o relatório.
 
 >[!NOTE]
 >
@@ -196,15 +196,17 @@ Consulte também &quot;[Como as regras de atribuição são calculadas para o Ad
 
 * *[!UICONTROL None]:* Para não entregar nenhum relatório ou notificação.
 
-* *[!UICONTROL S3]:* Para enviar o relatório concluído para um ou mais locais [!DNL Amazon Simple Storage Service] ([!DNL Amazon S3]), que você deve selecionar no campo **[!UICONTROL Destination Name]**.
-
-* *[!UICONTROL sFTP]:* Para enviar o relatório concluído para um ou mais locais SFTP, que você deve selecionar no campo **[!UICONTROL Destination Name]**.
+* *[!UICONTROL Email]:* Para especificar endereços de email para os quais enviar relatórios concluídos ou notificações se o relatório for cancelado devido a erros.
 
 * *[!UICONTROL FTP]:* Para enviar o relatório concluído para um ou mais locais FTP, que você deve selecionar no campo **[!UICONTROL Destination Name]**.
 
 * *[!UICONTROL FTP SSL] (Atualmente no Beta):* Para enviar o relatório concluído para um ou mais locais SSL FTP, que você deve selecionar no campo **[!UICONTROL Destination Name]**.
 
-* *[!UICONTROL Email]:* Para especificar endereços de email para os quais enviar relatórios concluídos ou notificações se o relatório for cancelado devido a erros.
+* *[!UICONTROL Google Sheets]:* Para entregar dados de relatório para uma planilha e uma planilha especificadas em [!DNL Google Sheets]. Esta opção não tem suporte para relatórios do [!UICONTROL Household Conversions]. Consulte as [[!UICONTROL Google Sheets] configurações de entrega](#google-sheets-delivery) abaixo.
+
+* *[!UICONTROL S3]:* Para enviar o relatório concluído para um ou mais locais [!DNL Amazon Simple Storage Service] ([!DNL Amazon S3]), que você deve selecionar no campo **[!UICONTROL Destination Name]**.
+
+* *[!UICONTROL sFTP]:* Para enviar o relatório concluído para um ou mais locais SFTP, que você deve selecionar no campo **[!UICONTROL Destination Name]**.
 
 **[!UICONTROL Email]:** (somente tipo de destino de email) Para cada endereço, insira o endereço e clique em **+**.
 
@@ -221,6 +223,16 @@ Consulte também &quot;[Como as regras de atribuição são calculadas para o Ad
   1. De volta às configurações do relatório, clique em **Atualizar nomes de destino.**
 
      O novo destino agora está disponível na lista de destinos existentes, e você pode adicioná-lo ao relatório.
+
+**[!UICONTROL GCP Key]:** (somente tipo de destino [!UICONTROL Google Sheets]) O nome de um destino de relatório [!DNL Google Sheets] salvo contendo as credenciais JSON da conta de serviço. O destino deve pertencer à mesma conta do DSP que o relatório.
+
+* Para usar um destino existente, selecione seu nome em **[!UICONTROL GCP Key]**.
+* Se um destino salvo não estiver listado, clique em **[!UICONTROL Refresh GCP Keys]**.
+* Para criar um destino, clique em **[!UICONTROL Add New GCP Key]** para abrir o formulário de destino em uma nova guia do navegador. Siga o procedimento em &quot;[Criar um destino de relatório](/help/dsp/reports/report-destinations/report-destination-create.md).&quot; Quando terminar, volte ao relatório e clique em **[!UICONTROL Refresh GCP Keys]** para disponibilizar o destino.
+
+**[!UICONTROL Spreadsheet ID]:** (somente tipo de destino [!UICONTROL Google Sheets]) A ID da planilha de destino, que é o valor entre `/d/` e `/edit` em sua URL [!DNL Google Sheets]. Insira somente a ID, não a URL completa ou o valor `gid` da planilha. A ID pode conter de 1 a 128 letras, dígitos, hifens ou sublinhados.
+
+**[!UICONTROL Sheet Name]:** (somente tipo de destino [!UICONTROL Google Sheets]) O nome exato da guia de planilha existente a ser atualizada. O nome é obrigatório e pode conter até 100 caracteres.
 
 >[!MORELIKETHIS]
 >

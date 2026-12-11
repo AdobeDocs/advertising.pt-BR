@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '183'
+source-wordcount: '223'
 ht-degree: 3%
 ---
 # Sobre destinos de relatórios
@@ -31,8 +31,9 @@ Você pode criar e gerenciar os locais de entrega, chamados *[!DNL report destin
 
 * [!DNL Amazon Simple Storage Service] ([!DNL S3])
 * FTP
-* SFTP
 * FTP SSL (na versão beta)
+* [!DNL Google Sheets]: o destino salvo contém credenciais de conta de serviço. Cada relatório especifica sua planilha e planilha de destino separadamente e o formulário de relatório aceita um destino ativo. Para usar os dados entregues nos painéis de [!DNL Google Data Studio], consulte &quot;[Usar dados de relatório personalizado no Google Data Studio](/help/dsp/reports/report-google-data-studio.md)&quot;.
+* SFTP
 
 >[!NOTE]
 >

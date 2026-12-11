@@ -12,11 +12,9 @@ role_v2:
     internal-label: User
 source-git-commit: a6ab21a588f5b069ea0783dee711f52d906a46f9
 workflow-type: tm+mt
-source-wordcount: 1085
+source-wordcount: '1085'
 ht-degree: 0%
-
 ---
-
 # Gerenciar perfis de marca em [!DNL Advertising Creative]
 
 *recurso do Beta*
@@ -37,13 +35,13 @@ As ações a seguir estão disponíveis para algumas funções de usuário.
 
 * Para cada perfil de marca:
 
-   * [Editar um perfil de marca](#edit-a-brand-profile)
+  * [Editar um perfil de marca](#edit-a-brand-profile)
 
-   * [Duplicação de um perfil de marca](#duplicate-a-brand-profile)
+  * [Duplicação de um perfil de marca](#duplicate-a-brand-profile)
 
-   * [Alterar a imagem em miniatura de um perfil de marca](#change-thumbnail-brand-profile)
+  * [Alterar a imagem em miniatura de um perfil de marca](#change-thumbnail-brand-profile)
 
-   * [Excluir um perfil de marca](#delete-a-brand-profile)
+  * [Excluir um perfil de marca](#delete-a-brand-profile)
 
 ## Criar um perfil de marca {#create-a-brand-profile}
 
@@ -53,7 +51,7 @@ As ações a seguir estão disponíveis para algumas funções de usuário.
 
 1. Clique em **[!UICONTROL + Add brand]**.
 
-1. Selecione o anunciante aplicável, insira um **[!UICONTROL Brand name]** exclusivo e clique em **[!UICONTROL Add brand]**.
+1. Select o anunciante aplicável, insira um **[!UICONTROL Brand name]** exclusivo e clique em **[!UICONTROL Add brand]**.
 
    A página de detalhes da marca é aberta com a guia **[!UICONTROL Overview]** ativa.
 

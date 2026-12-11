@@ -17,7 +17,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: faa6de4fca9b018a704740bbdc3aa5369ee11721
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '183'
 ht-degree: 0%
@@ -30,7 +30,7 @@ Você pode enviar uma consulta assistida por IA em toda a documentação [!DNL C
 
 ## Procure informações usando uma interface de bate-papo assistida por IA
 
-Consulte &quot;[Procurar documentação do produto usando uma interface de chat assistida por IA](/help/dsp/agent-chat.md)&quot;.
+Consulte &quot;[Procurar documentação do produto usando uma interface de chat assistida por IA](/help/dsp/ai-assistant/documentation-search.md)&quot;.
 
 ## Abrir um guia do usuário completo
 
@@ -39,14 +39,14 @@ Para abrir um guia completo do usuário explicando como usar todos os recursos, 
 <!--
 ## Ask the Adobe Advertising community
 
-Look for answers to your questions in the [Adobe Advertising community forums](https://experienceleaguecommunities.adobe.com/t5/adobe-advertising/ct-p/adobe-advertising-cloud-community?profile.language=pt).
+Look for answers to your questions in the [Adobe Advertising community forums](https://experienceleaguecommunities.adobe.com/t5/adobe-advertising/ct-p/adobe-advertising-cloud-community).
 -->
 
 ## Contato [!DNL Adobe]
 
 Para problemas de produto ou conta, faça o seguinte:
 
-* (Anunciantes com contratos de autoatendimento) Abra um tíquete para sua organização em [https://experienceleague.adobe.com/home?lang=pt-BR#support](https://experienceleague.adobe.com/home?lang=pt-BR&support-tab=home#support).
+* (Anunciantes com contratos de autoatendimento) Abra um tíquete para sua organização em [https://experienceleague.adobe.com/home#support](https://experienceleague.adobe.com/home?support-tab=home#support).
 
   Para o produto, selecione &quot;[!UICONTROL Advertising - Creative].&quot;
 

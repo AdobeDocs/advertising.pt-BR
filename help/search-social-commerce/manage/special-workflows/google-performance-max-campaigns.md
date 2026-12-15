@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
+source-git-commit: e8b0ea68e69738457b4cd7b7384209ff92216736
 workflow-type: tm+mt
-source-wordcount: '334'
+source-wordcount: '762'
 ht-degree: 0%
 ---
 # Implementar campanhas de desempenho máximo de [!DNL Google Ads]
@@ -52,3 +52,27 @@ Você pode configurar campanhas de desempenho máximo individualmente na exibiç
 1. Clique em **[!UICONTROL Review and Save]**, revise as configurações e clique em **[!UICONTROL Create]**.
 
 1. (Opcional) Adicione a campanha a um portfólio híbrido para otimização.
+
+## Práticas recomendadas
+
+* Organize cada grupo de ativos em torno de um tema comum, como uma categoria de produto ou tipo de serviço. Você pode combinar ativos no mesmo grupo para criar um anúncio, portanto, certifique-se de que eles trabalhem juntos. Forneça uma variedade de ativos de texto, imagem e vídeo de alta qualidade para suportar mais formatos de anúncio e inventário. Consulte a ajuda do [!DNL Google Ads] &quot;[Como os grupos de ativos funcionam](https://support.google.com/google-ads/answer/10724748?hl=en)&quot;.
+
+* Execute novas campanhas por pelo menos seis semanas para conceder ao [!DNL Google Ads] tempo de aprendizado de máquina para coletar dados e otimizar o desempenho antes de avaliar os resultados. Evite alterações frequentes nos orçamentos, nas estratégias de oferta ou no status da campanha durante esse período de aprendizado inicial. Consulte a [!DNL Google Ads] ajuda &quot;[Dicas de otimização para a campanha Desempenho máximo para todos os tipos de empresa](https://support.google.com/google-ads/answer/11385582?hl=en).&quot;
+
+## Interação com campanhas de pesquisa
+
+As campanhas de desempenho máximo complementam as campanhas de pesquisa baseadas em palavras-chave. [!DNL Google Ads] determina qual anúncio elegível serve quando várias campanhas na mesma conta podem corresponder a uma pesquisa:
+
+* Uma palavra-chave elegível de correspondência exata idêntica ao termo de pesquisa tem prioridade sobre as campanhas com máximo de desempenho. Esta não é uma preferência geral por palavras-chave de pesquisa de todos os tipos de correspondência.
+
+* Palavras-chave de correspondência ampla e frase idêntica e temas de pesquisa máxima de desempenho têm o próximo nível de prioridade. Para candidatos que não são idênticos ao termo de pesquisa, [!DNL Google Ads] considera a relevância. Quando os candidatos têm a mesma prioridade, o anúncio com a classificação de anúncio mais alta é priorizado.
+
+* Para pesquisas qualificadas para correspondência de termos de pesquisa [!DNL AI Max] e desempenho máximo, [!DNL Google Ads] usa a classificação de anúncio para selecionar o anúncio a ser veiculado.
+
+Essas preferências dependem da qualificação. Restrições de orçamento, direcionamento, baixo volume de pesquisa ou anúncios ou páginas de aterrissagem desaprovados podem impedir que uma campanha de pesquisa seja veiculada. As preferências também não se aplicam aos formatos de anúncios de compra.
+
+Para obter detalhes e exceções, consulte a ajuda do [!DNL Google Ads] &quot;[Sobre a priorização de grupos de anúncios e de ativos em uma conta do Google Ads](https://support.google.com/google-ads/answer/2756257?hl=en)&quot; e &quot;[Perguntas frequentes sobre o AI Max para campanhas de Pesquisa](https://support.google.com/google-ads/answer/15913066?hl=en).&quot;
+
+## Desempenho máximo para metas de viagem em [!DNL Google Ads]
+
+O [!DNL Google Ads] também oferece desempenho máximo para metas de viagem para ajudar os hotéis a direcionar reservas em seus canais de publicidade. Essas campanhas usam grupos de ativos específicos da propriedade e podem sugerir imagens, títulos, descrições e URLs dos dados do hotel. Você pode criar listas de propriedades em [!DNL Google Ads] ou vincular uma conta existente do [!DNL Hotel Center], e usar relatórios específicos de propriedade para avaliar o desempenho de cada hotel. Configurar campanhas de meta de viagem diretamente em [!DNL Google Ads]. Para obter configuração e relatórios específicos de propriedade, consulte a [!DNL Google Ads] ajuda &quot;[Sobre o Desempenho Máximo para metas de viagem](https://support.google.com/google-ads/answer/12200336?hl=en)&quot; e &quot;[Sobre metas de viagem de integração](https://support.google.com/google-ads/answer/12415140?hl=en).&quot;

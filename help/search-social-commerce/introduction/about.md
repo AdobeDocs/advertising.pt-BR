@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Insights
   - id: ebef6e6f-6552-40b6-b842-0c5256698a4e
     internal-label: Predictive modeling
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '776'
+source-wordcount: '771'
 ht-degree: 0%
 ---
 # Sobre o Adobe Advertising Search, Social e Commerce
@@ -45,7 +45,7 @@ Vários tipos de otimização estão disponíveis, permitindo Pesquisa, Social e
 
 Dependendo da sua função, talvez você possa exibir simulações de desempenho do portfólio, que usam modelagem preditiva para identificar o ponto de gasto ideal, e relatórios detalhados de precisão de previsão. Todos os usuários podem usar a Ferramenta de recomendação de gastos para identificar a distribuição de orçamento ideal entre portfólios.
 
-Para obter mais informações, consulte o capítulo Portfólios no Guia de otimização, que está disponível em Pesquisa, Social e Commerce.
+Para obter mais informações, consulte &quot;[Sobre portfólios](/help/search-social-commerce/manage/portfolios/portfolio-about.md)&quot; e &quot;[Visão geral da inicialização e gerenciamento de portfólios](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md).&quot;
 
 ## A interface de gestão de anúncios
 

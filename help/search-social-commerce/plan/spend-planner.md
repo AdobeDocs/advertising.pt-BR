@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '1020'
 ht-degree: 0%
@@ -41,7 +41,7 @@ Os relatórios de recomendação de gastos incluem os seguintes dados:
 
 * Dois gráficos de rosca mostrando o gasto e a receita esperada ou a distribuição de cliques por portfólio para 1\) as metas de gastos atuais e 2\) as metas de gastos propostas.
 
-* Um gráfico de barras para cada um dos portfólios, mostrando o gasto diário recomendado (custo) e a distribuição de receita prevista ou a distribuição de cliques quando você mantém a meta de gasto diário total atual em todos os portfólios selecionados, ou para uma meta de gasto total proposta. Opcionalmente, é possível aplicar as metas de gastos recomendadas aos portfólios selecionados, o que afeta a licitação no próximo ciclo de execução de lances.
+* Um gráfico de barras para cada um dos portfólios, mostrando o gasto diário recomendado (custo) e a distribuição de receita prevista ou a distribuição de cliques quando você mantém a meta de gasto diário total atual em todos os portfólios selecionados, ou para uma meta de gasto total proposta. Opcionalmente, é possível aplicar as metas de gastos recomendadas aos portfólios selecionados, o que afeta as licitações no [próximo ciclo de execução de licitação](/help/search-social-commerce/manage/portfolios/portfolio-automated-bid-cycles.md).
 
 ## Ações disponíveis
 
@@ -59,11 +59,11 @@ Os relatórios de recomendação de gastos incluem os seguintes dados:
 
    1. Clique em **[!UICONTROL Select Objective]**.
 
-   1. Selecione o objetivo do portfólio.
+   1. Select o objetivo do portfólio.
 
-   1. Selecione a moeda.
+   1. Select a moeda.
 
-   1. (Opcional) Selecione uma estratégia de gastos do portfólio para filtrar ainda mais a lista de portfólios.
+   1. (Opcional) O Select tem uma estratégia de gastos do portfólio para filtrar ainda mais a lista de portfólios.
 
    1. Marque a caixa de seleção ao lado de cada portfólio a ser incluído.
 
@@ -87,11 +87,11 @@ Os relatórios de recomendação de gastos incluem os seguintes dados:
 
 1. Visualizar dados usando os orçamentos combinados atuais para os portfólios selecionados:
 
-   1. Selecione o objetivo do portfólio.
+   1. Select o objetivo do portfólio.
 
-   1. Selecione a moeda.
+   1. Select a moeda.
 
-   1. (Opcional) Selecione uma estratégia de gastos do portfólio para filtrar ainda mais a lista de portfólios.
+   1. (Opcional) O Select tem uma estratégia de gastos do portfólio para filtrar ainda mais a lista de portfólios.
 
    1. Marque a caixa de seleção ao lado de cada portfólio a ser incluído. Para selecionar todos os portfólios, marque a caixa de seleção ao lado de [!UICONTROL Portfolios].
 
@@ -116,7 +116,7 @@ Os relatórios de recomendação de gastos incluem os seguintes dados:
 
 1. [Gerar um relatório de recomendações de gastos](#spend-recommendations-generate) para um ou mais portfólios com orçamentos diários.
 
-1. Marque a caixa de seleção ao lado de cada portfólio para o qual deseja aplicar o target de gasto recomendado. Para selecionar todos os portfólios, marque a caixa de seleção ao lado de **[!UICONTROL Select All Recommendations]**.
+1. Marque a caixa de seleção ao lado de cada portfólio para o qual deseja aplicar a meta de gastos recomendada. Para selecionar todos os portfólios, marque a caixa de seleção ao lado de **[!UICONTROL Select All Recommendations]**.
 
 1. Clique em **[!UICONTROL Apply Selected Recommendations]**.
 
@@ -133,7 +133,7 @@ Os relatórios de recomendação de gastos incluem os seguintes dados:
 
 1. [Gerar um relatório de recomendações de gastos](#spend-recommendations-generate-legacy) para um ou mais portfólios com orçamentos diários.
 
-1. Marque a caixa de seleção ao lado de cada portfólio para o qual deseja aplicar o target de gasto recomendado. Para selecionar todos os portfólios, marque a caixa de seleção ao lado de **[!UICONTROL Select All Recommendations]**.
+1. Marque a caixa de seleção ao lado de cada portfólio para o qual deseja aplicar a meta de gastos recomendada. Para selecionar todos os portfólios, marque a caixa de seleção ao lado de **[!UICONTROL Select All Recommendations]**.
 
 1. Clique em **[!UICONTROL Apply Selected Recommendations]**.
 

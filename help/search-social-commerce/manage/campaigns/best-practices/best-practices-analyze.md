@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '255'
+source-wordcount: '240'
 ht-degree: 0%
 ---
 # Analise relatórios para refinar suas palavras-chave e configurações de campanha
@@ -31,7 +31,7 @@ Relatórios avançados podem ajudá-lo a tomar decisões estratégicas sobre as 
 
 * Seja conservador ao excluir sites de suas campanhas, pois o conteúdo e as alterações de mercado podem alterar rapidamente o valor do tráfego de um site.
 
-Para obter mais informações sobre como ajustar palavras-chave e configurações de campanha, consulte &quot;Ajustar as estratégias de portfólio&quot; na seção Portfólios do Guia de Otimização, que está disponível em Pesquisa, Social e Commerce.<!-- verify convention for referencing Optimization Guide here -->
+Para obter mais informações sobre como ajustar palavras-chave e configurações de campanha, consulte &quot;[Monitoramento e gerenciamento do desempenho do portfólio](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md#growth-opportunities).&quot;
 
 >[!TIP]
 >

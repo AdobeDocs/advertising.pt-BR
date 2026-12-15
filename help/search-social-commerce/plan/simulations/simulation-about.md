@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '1241'
+source-wordcount: '1245'
 ht-degree: 0%
 ---
 # Sobre simulações
@@ -136,7 +136,7 @@ A tabela de dados mostra o progresso de cada simulação; o [!UICONTROL Target M
 
 Monitore relatórios de simulação nas seguintes situações:
 
-* Antes de iniciar um portfólio para estimar o desempenho que você pode esperar com as configurações correspondentes; use pelo menos duas semanas de dados. Se os resultados da simulação indicarem um desempenho menor do que o esperado com base nos dados históricos das campanhas incluídas, investigue e resolva os problemas antes de iniciar o portfólio.
+* Antes de iniciar um portfólio, [estabeleça uma linha de base de desempenho](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md) para estimar o desempenho que você pode esperar com as configurações de portfólio correspondentes; use pelo menos duas semanas de dados. Se os resultados da simulação indicarem um desempenho menor do que o esperado com base nos dados históricos das campanhas incluídas, investigue e resolva os problemas antes de iniciar o portfólio.
 
 * Após qualquer alteração importante em um portfólio, como adicionar uma campanha ou alterar o objetivo. Se você fizer alterações na data de início da modelagem do portfólio, no peso de uma métrica de conversão ou no valor de clique de um objetivo, aguarde até depois das 17:00 PST do dia seguinte para executar a simulação, quando modelos de custo e receita atualizados estiverem disponíveis.
 

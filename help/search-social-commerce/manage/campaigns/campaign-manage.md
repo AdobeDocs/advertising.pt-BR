@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '2401'
+source-wordcount: '2392'
 ht-degree: 0%
 ---
 # Gerenciar campanhas
@@ -110,7 +110,7 @@ Você pode editar configurações para campanhas individuais. Você também pode
 
    * Mantenha o cursor sobre o nome da entidade e clique em **[!UICONTROL ...]>[!UICONTROL Edit]**.
 
-   * Marque a caixa de seleção ao lado da campanha. Na barra de ferramentas de ações em massa, clique em **[!UICONTROL Edit]**.
+   * Select: a caixa de seleção ao lado da campanha. Na barra de ferramentas de ações em massa, clique em **[!UICONTROL Edit]**.
 
 1. Edite o [Baidu](/help/search-social-commerce/manage/campaigns/campaign-settings-baidu.md), [ChatGPT Ads](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), [Google Ads](/help/search-social-commerce/manage/campaigns/campaign-settings-google.md), [LY Ads](/help/search-social-commerce/manage/campaigns/campaign-settings-ly.md), <!-- [Meta Ads](/help/search-social-commerce/manage/campaigns/campaign-settings-meta.md), --> [Microsoft Advertising](/help/search-social-commerce/manage/campaigns/campaign-settings-microsoft.md) ou [Yandex](/help/search-social-commerce/manage/campaigns/campaign-settings-yandex.md) configurações de campanha.
 
@@ -150,7 +150,7 @@ Você também pode excluir (chamado de &quot;arquivamento&quot; em [!DNL ChatGPT
 
    * Mantenha o cursor sobre a linha da campanha e clique em **[!UICONTROL ...]>[!UICONTROL Delete]**.
 
-   * Mantenha o cursor sobre a linha da campanha e clique em ![Editar](/help/search-social-commerce/assets/edit.png "Editar") ao lado da coluna [!UICONTROL Status]. Selecione **[!UICONTROL Deleted]**.
+   * Mantenha o cursor sobre a linha da campanha e clique em ![Editar](/help/search-social-commerce/assets/edit.png "Editar") ao lado da coluna [!UICONTROL Status]. Select **[!UICONTROL Deleted]**.
 
 ## Atribuir campanhas a um portfólio {#campaign-portfolio}
 
@@ -170,7 +170,7 @@ Nem todos os tipos de campanha e redes de anúncios estão qualificados para oti
 
 1. Na barra de ferramentas de ações em massa, clique em **+[!UICONTROL Assign]** > **[!UICONTROL Existing Portfolio]**.
 
-1. Selecione o portfólio.
+1. Select do portfólio.
 
 1. Clique em **[!UICONTROL Assign Now]**.
 
@@ -196,11 +196,11 @@ Quando você remove uma campanha de um portfólio, o Search, o Social e o Commer
 
 A ação é registrada no histórico de alterações do portfólio.
 
-Para obter mais informações sobre otimização, consulte o Guia de otimização, que está disponível no Search, Social e Commerce.
+Para obter mais informações sobre otimização, consulte &quot;[Sobre portfólios](/help/search-social-commerce/manage/portfolios/portfolio-about.md)&quot;.
 
 1. No menu principal, clique em **[!UICONTROL Manage]>[!UICONTROL Portfolios]**.
 
-1. Marque a caixa de seleção ao lado do portfólio.
+1. Select: marque a caixa de seleção ao lado do portfólio.
 
 1. Na barra de ferramentas de ações em massa, clique em **[!UICONTROL Edit]**.
 
@@ -234,7 +234,7 @@ Você pode atribuir uma única restrição a uma ou mais campanhas.
 
 1. Na barra de ferramentas de ações em massa, clique em **+[!UICONTROL Assign]** > **[!UICONTROL Constraint]**.
 
-1. Selecione a restrição.
+1. Select a restrição.
 
 1. Clique em **[!UICONTROL Assign Now]**.
 
@@ -242,13 +242,13 @@ Você pode atribuir uma única restrição a uma ou mais campanhas.
 
 1. Em **[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Campaigns] >[!UICONTROL Campaigns]**, selecione a exibição de componente de conta.
 
-1. Marque a caixa de seleção ao lado de cada linha relevante.
+1. Select marca a caixa de seleção ao lado de cada linha relevante.
 
-   Para obter dicas sobre como selecionar várias linhas, consulte &quot;[Selecionar várias linhas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Para obter dicas sobre como selecionar várias linhas, consulte &quot;[Várias linhas do Select](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Na barra de ferramentas acima da tabela de dados, clique em **[!UICONTROL More]** e em **[!UICONTROL Assign]** > **[!UICONTROL Constraint]**.
 
-1. Selecione a restrição aplicável.
+1. Select a restrição aplicável.
 
 1. (Opcional) Insira detalhes adicionais:
 
@@ -276,9 +276,9 @@ Você pode atribuir uma única restrição a uma ou mais campanhas.
 
 1. Em **[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Campaigns] >[!UICONTROL Campaigns]**, selecione a exibição de componente de conta.
 
-1. Marque a caixa de seleção ao lado de cada componente do qual deseja remover a restrição.
+1. Select marca a caixa de seleção ao lado de cada componente do qual você deseja remover a restrição.
 
-   Para obter dicas sobre como selecionar várias linhas, consulte &quot;[Selecionar várias linhas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Para obter dicas sobre como selecionar várias linhas, consulte &quot;[Várias linhas do Select](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Na barra de ferramentas acima da tabela de dados, clique em **[!UICONTROL More]** e em **[!UICONTROL Unassign]** > **[!UICONTROL Constraint]**.
 
@@ -298,7 +298,7 @@ Você pode atribuir uma única restrição de target a uma ou mais campanhas.
 
 1. Na barra de ferramentas de ações em massa, clique em **+[!UICONTROL Assign]** > **[!UICONTROL Target Constraint]**.
 
-1. Selecione a restrição.
+1. Select a restrição.
 
 1. Clique em **[!UICONTROL Assign Now]**.
 
@@ -324,7 +324,7 @@ Você pode atribuir uma única restrição de target a uma ou mais campanhas.
 
 1. Marque a caixa de seleção ao lado de cada campanha à qual você atribuirá um valor de rótulo.
 
-   Para obter dicas sobre como selecionar várias linhas, consulte &quot;[Selecionar várias linhas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Para obter dicas sobre como selecionar várias linhas, consulte &quot;[Várias linhas do Select](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Na barra de ferramentas de ações em massa, clique em **+[!UICONTROL Assign]** > **[!UICONTROL Label Classification]**.
 
@@ -356,7 +356,7 @@ Remover um valor de classificação remove a associação com o componente de co
 
 1. Marque a caixa de seleção ao lado de cada campanha da qual você removerá um valor de rótulo.
 
-   Para obter dicas sobre como selecionar várias linhas, consulte &quot;[Selecionar várias linhas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Para obter dicas sobre como selecionar várias linhas, consulte &quot;[Várias linhas do Select](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Na barra de ferramentas de ações em massa, clique em **[!UICONTROL Unassign]** > **[!UICONTROL Label Classification]**.
 

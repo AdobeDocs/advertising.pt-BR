@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '650'
+source-wordcount: '657'
 ht-degree: 0%
 ---
 # Configurar campanhas e contas de rede de publicidade
@@ -61,7 +61,7 @@ Esta lista de verificação fornece os detalhes da conta e da campanha para o [f
 
 1. **Configure e valide o rastreamento antes de iniciar.**
 
-   Selecione o [método de rastreamento de conversão](/help/search-social-commerce/tracking/conversion-tracking-about.md) que corresponde à sua implementação. Quando necessário, [gerar e aplicar URLs de rastreamento de cliques](/help/search-social-commerce/tracking/click-tracking-ways-to-generate.md) e [gerar tags de rastreamento de conversão](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md).
+   Select o [método de rastreamento de conversão](/help/search-social-commerce/tracking/conversion-tracking-about.md) que corresponde à sua implementação. Quando necessário, [gerar e aplicar URLs de rastreamento de cliques](/help/search-social-commerce/tracking/click-tracking-ways-to-generate.md) e [gerar tags de rastreamento de conversão](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md).
 
    Configure todos os [integrações](/help/integrations/home.md) ou [feeds de conversão](/help/search-social-commerce/tracking/tracking-about.md) necessários e valide se as conversões podem ser atribuídas conforme esperado. Para campanhas somente de rastreamento, aplique os URLs de rastreamento gerados no editor da rede de publicidade.
 
@@ -81,7 +81,7 @@ Esta lista de verificação fornece os detalhes da conta e da campanha para o [f
 
    Confirme se os dados de custo, clique e conversão estão disponíveis para cada campanha. Compare os dados de conversão com a origem apropriada, incluindo [!DNL Google Ads] e [!DNL Microsoft Advertising] quando aplicável. Use intervalos de datas consistentes e configurações de atribuição ao comparar relatórios.
 
-   Para um novo portfólio, [ative-o](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) para coletar e modelar dados. Valide as configurações de dados e portfólio antes de habilitar a otimização.
+   Para um novo portfólio, [ative-o](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) para coletar e modelar dados. Valide as configurações de dados e portfólio antes de habilitar a otimização. Consulte &quot;[Estabelecer uma linha de base para o desempenho do portfólio](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md).&quot;
 
 1. **(Opcional) Inicia a otimização do portfólio.**
 

@@ -8,9 +8,9 @@ product_v2:
 feature_v2:
   - id: d26a7c77-52b3-5c68-80ee-315aaaaee689
     internal-label: Search Alerts
-source-git-commit: 6477ff929fe6892d7d0610ca384392873499938f
+source-git-commit: 6254e9c53aecc39b28ce288927d3647655f84f1a
 workflow-type: tm+mt
-source-wordcount: '1285'
+source-wordcount: '1867'
 ht-degree: 0%
 ---
 # (Nova interface) Gerenciar alertas personalizados
@@ -26,6 +26,33 @@ Quando uma instância de alerta é acionada para um modelo de alerta:
 * O alerta está listado na guia [!UICONTROL Triggered Alerts] do painel [!UICONTROL Custom Alert Templates].<!-- Not available as of 5/22 for alerts triggered the day before:  A downloadable report is available for ten days after the alert is triggered. -->
 
 <!-- This doesn't seem to be true as of 5/22 -- check on this behavior:    * The alert is listed in the [!UICONTROL Notifications] center in the applicable entity view, which is available from the right toolbar. Notifications remain in the [!UICONTROL Notifications] center unless you delete them or mark them as read. -->
+
+## Exemplo de casos de uso
+
+Use os exemplos a seguir para identificar problemas de desempenho e falhas na configuração da conta. Substitua os limites de exemplo pelos valores apropriados para a sua empresa e selecione a métrica de conversão que representa sua meta.
+
+As colunas disponíveis em [!UICONTROL Alert me when] dependem do anunciante e da entidade selecionada em [!UICONTROL What entity to monitor?]. Use apenas colunas e operadores disponíveis para essa entidade. Para medidas calculadas, como CPA, ROI ou uma taxa de rastreamento, selecione uma métrica existente ou primeiro [crie uma métrica personalizada](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-create.md) e confirme se ela aparece na lista de condições. Não é possível inserir uma fórmula diretamente em uma condição de alerta.
+
+Todas as condições em um alerta são unidas usando AND. Para acionar um alerta quando qualquer uma das várias condições for atendida, crie um modelo de alerta separado para cada condição.
+
+Nas expressões abaixo, *X* representa o limite e *Conversões* representa a métrica de conversão selecionada. As expressões resumem as condições a serem selecionadas na interface do usuário; elas não são fórmulas a serem inseridas.
+
+| Caso de uso | Entidade a ser monitorada | Exemplo de condições e janela de dados | Finalidade |
+|---|---|---|---|
+| CPA alto ou ROI baixo | [!UICONTROL Campaign] ou [!UICONTROL Ad Group] | CPA `>` *X*<br> Alerta separado: ROI `<` *X*<br> Janela: [!UICONTROL Last 7 Days] ou outro intervalo com conversões suficientes. Corresponder cada limite à definição e às unidades da métrica selecionada. | Identifique campanhas ou grupos de anúncios que não estão atingindo as metas de eficiência. Para gastar sem conversões, use o exemplo &quot;Custo alto sem conversões&quot; em vez de um índice CPA com um denominador zero. |
+| Alto custo sem conversões | [!UICONTROL Campaign] ou [!UICONTROL Ad Group] | [!UICONTROL Cost] `>` *X* E *Conversões* `= 0`<br>Janela: [!UICONTROL Last 7 Days]. | Identifique os gastos que não estão produzindo as conversões desejadas. |
+| CPC alto para tráfego de marca | [!UICONTROL Campaign], [!UICONTROL Ad Group] ou [!UICONTROL Keyword] | [!UICONTROL CPC] `>` *X* E Nome `contains "brand"`<br>Janela: [!UICONTROL Last 7 Days]. Substitua a condição do nome pela sua convenção de nomenclatura de marca ou por uma condição de classificação de etiqueta disponível. | Identifique os custos crescentes de cliques para o tráfego da sua marca. Use uma convenção de nomenclatura ou um rótulo que diferencie de maneira confiável o tráfego da marca. |
+| Cliques de palavra-chave sem conversões | [!UICONTROL Keyword] | [!UICONTROL Clicks] `>` *X* E *Conversões* `= 0`<br>Janela: [!UICONTROL Last 7 Days]. | Identifique palavras-chave que atraem cliques sem produzir as conversões desejadas. |
+| Impressões de palavra-chave sem cliques | [!UICONTROL Keyword] | [!UICONTROL Impressions] `>` *X* E [!UICONTROL Clicks] `= 0`<br>Janela: [!UICONTROL Last 7 Days]. | Identifique palavras-chave com exposição, mas sem atividade de click-through. |
+| Impressões de anúncios sem custo | [!UICONTROL Ad] | [!UICONTROL Impressions] `>` *X* E [!UICONTROL Cost] `= 0`<br>Janela: [!UICONTROL Last 7 Days]. | Identifique anúncios com impressões, mas sem custo registrado. Revise os cliques e a taxa de cliques para avaliar o engajamento. |
+| Campanhas ativas sem gastos | [!UICONTROL Campaign] | [!UICONTROL Status] `= active` E [!UICONTROL Cost] `= 0`<br>Janela: [!UICONTROL Yesterday]. | Identifique uma inatividade inesperada. Investigue a entrega, as aprovações, os orçamentos, a cobrança e a sincronização de dados, conforme apropriado. |
+| Campanhas ativas sem conversões | [!UICONTROL Campaign] | [!UICONTROL Status] `= active` E *Conversões* `= 0`<br>Janela: [!UICONTROL Yesterday] ou [!UICONTROL Last 7 Days] para campanhas com menor volume de conversão. | Identifique possíveis problemas de entrega, site ou rastreamento. Analise o tráfego e o volume de conversão normal antes de tirar conclusões. |
+| Baixa taxa de instâncias por cliques do Adobe Analytics | [!UICONTROL Campaign] | Taxa de instâncias por cliques `< 0.5` E [!UICONTROL Clicks] `> 0`<br>Janela: [!UICONTROL Yesterday]. Primeiro, crie uma métrica numérica personalizada para `instances / clicks` usando a métrica de instâncias [!DNL Analytics] disponível. | Sinalizar uma proporção abaixo de 50% para investigação. Use o nome da métrica importada real e confirme se a métrica personalizada está disponível como uma condição de alerta. |
+| Nenhuma exibição de página do Adobe Analytics | [!UICONTROL Campaign] | Exibições de página `= 0`<br>Janela: [!UICONTROL Yesterday]. Requer uma métrica de exibição de página [!DNL Analytics] importada disponível como uma condição de alerta. | Identifique campanhas sem exibições de página registradas. Revise a disponibilidade de tráfego e dados para distinguir a inatividade de um possível site ou problema de rastreamento. |
+| Campanhas ativas sem um portfólio | [!UICONTROL Campaign] | [!UICONTROL Status] `= active` E [!UICONTROL Portfolio] `=` [!UICONTROL unassigned]. | Identifique campanhas que podem precisar ser atribuídas a um portfólio. Verifique se a falta de uma atribuição é intencional. |
+| Campanhas ativas sem um rótulo | [!UICONTROL Campaign] | [!UICONTROL Status] `= active` E classificação de rótulo `=` [!UICONTROL unassigned]. Exige que a coluna de classificação e o operador estejam disponíveis. | Identifique os rótulos ausentes que podem causar segmentação incompleta nos relatórios. Crie um modelo separado para cada classificação que você precisa verificar independentemente. |
+
+Para exemplos que usam conversões ou métricas [!DNL Analytics], permita atrasos normais de relatórios e atribuição ao escolher a janela de dados e o tempo de notificação. Um alerta identifica condições correspondentes; ele não estabelece a causa de um problema.
 
 ## A visualização [!UICONTROL Custom Alerts]
 

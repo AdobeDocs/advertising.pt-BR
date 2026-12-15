@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '2398'
+source-wordcount: '2420'
 ht-degree: 2%
 ---
 # Advertising Search, Social &amp; Commerce {#search-social-commerce}
@@ -80,14 +80,18 @@ ht-degree: 2%
   + [Sobre o gerenciamento de campanhas e portfólios](/help/search-social-commerce/manage/manage-about.md)
   + Portfólios {#portfolios}
     + [Sobre portfólios](/help/search-social-commerce/manage/portfolios/portfolio-about.md)
-    + [Gerenciar grupos de portfólio](/help/search-social-commerce/manage/portfolios/portfolio-group-manage.md)
+    + [Visão geral da inicialização e do gerenciamento de portfólios](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)
     + [Criar um portfólio](/help/search-social-commerce/manage/portfolios/portfolio-create.md)
     + [Duplicação de um portfólio](/help/search-social-commerce/manage/portfolios/portfolio-duplicate.md)
     + [Editar detalhes do portfólio](/help/search-social-commerce/manage/portfolios/portfolio-edit.md)
     + [Editar configurações de portfólio em massa usando arquivos de bulksheet](/help/search-social-commerce/manage/portfolios/portfolio-bulksheets.md)
     + [Renomear um portfólio](/help/search-social-commerce/manage/portfolios/portfolio-rename.md)
-    + [Alterar o status de um portfólio](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)
     + [Configurações do Portfolio](/help/search-social-commerce/manage/portfolios/portfolio-settings.md)
+    + [Estabeleça uma linha de base para o desempenho do portfólio](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)
+    + [Alterar o status de um portfólio](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)
+    + [Monitoramento e gerenciamento do desempenho do portfólio](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md)
+    + [Ciclos de ofertas automatizados para portfólios](/help/search-social-commerce/manage/portfolios/portfolio-automated-bid-cycles.md)
+    + [Gerenciar grupos de portfólio](/help/search-social-commerce/manage/portfolios/portfolio-group-manage.md)
     + [Executar e baixar simulações da exibição [!UICONTROL Portfolios]](/help/search-social-commerce/manage/portfolios/portfolio-create-simulation.md)
     + [Exibir um gráfico de desempenho na exibição [!UICONTROL Portfolios]](/help/search-social-commerce/manage/portfolios/portfolio-view-performance-graph.md)
     + [Exibir detalhes de desempenho do portfólio](/help/search-social-commerce/manage/portfolios/portfolio-details.md)

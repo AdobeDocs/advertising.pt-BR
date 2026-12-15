@@ -10,7 +10,7 @@ feature_v2:
     internal-label: Search Portfolios
   - id: ae57d55f-b168-5358-b114-c3974b1b3d77
     internal-label: Search Optimization
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 0%
@@ -43,7 +43,7 @@ Todas as alterações no status do portfólio são registradas no histórico de 
 
    * Para otimizar (iniciar) um portfólio ativo:
 
-     1. Selecione **[!UICONTROL Optimized]**.
+     1. Select **[!UICONTROL Optimized]**.
 
      1. Na mensagem de confirmação, clique em **[!UICONTROL Update]**.
 
@@ -52,7 +52,7 @@ Todas as alterações no status do portfólio são registradas no histórico de 
      >[!NOTE]
      >
      >* Você pode alterar o status para otimizado somente se o portfólio já estiver ativo e contiver pelo menos uma campanha ativa com pelo menos um anúncio ativo e palavra-chave/posicionamento.
-     >* Antes de alterar o status para otimizado, você deve implementar as tags de rastreamento de conversão nas páginas da Web do anunciante. Além disso, a prática recomendada é executar uma análise de linha de base.
+     >* Antes de alterar o status para otimizado, você deve implementar as tags de rastreamento de conversão nas páginas da Web do anunciante. Além disso, a prática recomendada é [executar uma análise de linha de base](portfolio-establish-baseline.md).
      >* Ao iniciar um novo portfólio, verifique se a data de início é hoje ou posterior.
      >* Evite alterar o portfólio na primeira semana após a otimização, mesmo que o desempenho seja volátil.
      >* Quando a Search, Social e Commerce começar a otimizar um portfólio, permita que ele gerencie todo o orçamento de campanha futura e (quando aplicável) as alterações de oferta (quando aplicável). Search, Social e Commerce substituirão todas as alterações feitas na rede de anúncios.

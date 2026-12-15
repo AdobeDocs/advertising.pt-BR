@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '886'
 ht-degree: 0%
@@ -95,7 +95,7 @@ Este é o fluxo de trabalho geral para implementar e usar o Search, Social e Com
       >
       >Search, Social e Commerce ainda rastreia e relata dados de campanhas que não são atribuídas a portfólios, mas não fornece otimização para eles.
 
-   1. Depois que dados suficientes estiverem disponíveis para criar uma linha de base, a equipe poderá [alterar o status do portfólio para otimizado](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md), permitindo que o Search, Social e Commerce otimize ofertas, orçamentos e/ou metas de estratégia de oferta para o portfólio, com base no tipo de portfólio e nas estratégias de oferta de campanha.
+   1. Depois que dados suficientes estiverem disponíveis para [estabelecer uma linha de base](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md), a equipe poderá [alterar o status do portfólio para otimizado](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) — permitindo que o Search, Social e Commerce otimizem ofertas, orçamentos e/ou metas de estratégia de oferta para o portfólio, com base no tipo de portfólio e nas estratégias de oferta de campanha.
 
    Consulte &quot;[Sobre portfólios](/help/search-social-commerce/manage/portfolios/portfolio-about.md)&quot; para obter suporte à otimização e status do portfólio.
 

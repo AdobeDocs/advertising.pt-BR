@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '3961'
+source-wordcount: '3948'
 ht-degree: 0%
 ---
 # Perguntas frequentes Sobre relatórios personalizados
@@ -75,7 +75,7 @@ Quando a linha inclui dados para campanhas de pesquisa habilitadas para conteúd
 +++Devido a mudanças sazonais ou de mercado, meus relatórios mostram dados atípicos. Isso afeta os lances depois que as condições são alteradas?
 O recurso de otimização cria seus modelos de receita para cada unidade de oferta diariamente para garantir que ele identifique e responda imediatamente às tendências, e os modelos incorporam dados históricos de longo prazo para ajudar a prever o desempenho sazonal. A configuração de meia-vida[&#128279;](/help/search-social-commerce/glossary.md#q-r) do modelo de receita do portfólio também determina a intensidade com que os dados de receita recentes são ponderados. A prática recomendada é reduzir a meia-vida durante um período de desempenho atípico, mas aumentá-la depois que o modelo de receita for ajustado. Em caso de dúvidas sobre a necessidade de ajustar a meia-vida, entre em contato com a equipe de conta da Adobe.
 
-Se você não quiser que os dados do período afetem lances futuros, poderá optar por excluir essas datas do modelo. Entre em contato com a equipe de conta da Adobe para excluir as datas.
+Se não quiser que os dados do período afetem lances futuros, você poderá [excluir essas datas dos modelos](/help/search-social-commerce/manage/portfolios/portfolio-about.md#exclude-model-dates).
 +++
 
 +++Posso criar um relatório sobre uma métrica de propriedade de conta específica, como [!UICONTROL Device] ou [!UICONTROL Objective Name]?

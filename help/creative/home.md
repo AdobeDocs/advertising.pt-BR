@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 44bb4cdb1d132bbc25e39f8b63efea3a507dff40
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '2126'
+source-wordcount: '2188'
 ht-degree: 0%
 ---
 # Novidades do [!DNL Creative] 2.0
@@ -35,6 +35,7 @@ Os seguintes recursos são novos ou foram alterados recentemente.
 
 | Data | Recurso | Descrição | Para obter mais informações |
 | ---- | ------- | ----------- | -------------------- |
+| 19 de novembro de 2026 | Recomendações baseadas em desempenho para anúncios padrão | (Recurso do Beta) Revise as sugestões baseadas em desempenho para anúncios padrão da coluna [!UICONTROL Recommendations] em [!UICONTROL Experiences]. Baixe recomendações ou use o [!UICONTROL Ad Variations Generator] para criar variações de criações de exibição flexíveis qualificadas do HTML5, depois salve e atribua os novos anúncios à experiência.<br><br>Para usar o recurso, contate a equipe de conta da Adobe. | Consulte &quot;[Recomendações baseadas em desempenho para anúncios padrão](/help/creative/experiences/experience-performance-based-recommendations.md).&quot; |
 | 6 de novembro de 2026 | Nova interface de usuário [!DNL Creative Library] | Agora você pode importar tags de anúncios para um ou mais anúncios hospedados em servidores de anúncios de terceiros usando uma folha de tráfico. A interface herdada ainda oferece suporte à inserção de uma tag de anúncio para um único criativo de terceiros. | Consulte &quot;[Sobre suas bibliotecas criativas](/help/creative/creative-libraries/creative-libraries-about.md)&quot; e &quot;[Adicionar criativos padrão a uma biblioteca criativa](/help/creative/creative-libraries/creative-add-standard.md).&quot; |
 | 4 de novembro de 2026 | [!DNL Creative Studio] | (Não está mais na versão beta) Use a IA para gerar modelos de anúncio de exibição de uma imagem de anúncio de exibição estática existente ou de um prompt de texto. | Consulte &quot;[Gerenciar modelos de anúncios em [!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-manage-templates.md).&quot; |
 | 28 de outubro de 2026 | Editor de árvore de decisão orientado por IA | (Recurso do Beta) Agora você pode criar e editar experiências com direcionamento de árvore decisória usando um editor orientado por IA. Descreva a estrutura de direcionamento ou as alterações desejadas em uma conversa em linguagem natural e revise a árvore decisória resultante. Você também pode editar a tela diretamente para gerenciar os nós de destino, atribuir pacotes criativos e configurar a otimização criativa, a programação e os URLs de rastreamento. O editor orientado por IA é aberto por padrão; o editor manual permanece disponível. | Consulte &quot;[O layout da árvore de decisão](/help/creative/experiences/experience-decision-tree.md),&quot; &quot;[Criar uma experiência com direcionamento](/help/creative/experiences/experience-create-targeting.md),&quot; e &quot;[Editar uma experiência com direcionamento](/help/creative/experiences/experience-edit-targeting.md).&quot; |

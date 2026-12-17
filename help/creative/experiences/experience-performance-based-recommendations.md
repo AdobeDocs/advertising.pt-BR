@@ -17,9 +17,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f89723691b6140a47782006518a8d49f1598ca09
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '1202'
+source-wordcount: '1182'
 ht-degree: 0%
 ---
 # Recomendações baseadas em desempenho para anúncios padrão
@@ -36,7 +36,7 @@ O Recommendations ajuda você a decidir qual conteúdo de anúncio alterar. Eles
 
 ## Disponibilidade {#availability}
 
-O recurso **[!UICONTROL Recommendations]** deve ser habilitado para a sua conta. A coluna **[!UICONTROL Recommendations]** está disponível nas exibições de cartão e tabela de **[!UICONTROL Experiences]** para usuários com acesso ao recurso, independentemente de o **[!UICONTROL Metrics]** estar ou não habilitado.
+Contate a equipe de conta da Adobe para aceitar o recurso **[!UICONTROL Recommendations]**.
 
 A geração de anúncios com base em recomendações está disponível para criações de exibição flexíveis do HTML5. Para uma experiência com direcionamento de árvore decisória, o pacote selecionado deve conter pelo menos um criativo flexível. Para uma experiência sem definição de metas da árvore de decisão, o criativo selecionado deve ser flexível.
 
